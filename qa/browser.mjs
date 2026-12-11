@@ -1,0 +1,134 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import { extname } from 'node:path';
+
+const require = createRequire(import.meta.url);
+const { chromium } = require(process.env.PHARMAMAP_PLAYWRIGHT || 'playwright-core');
+const axePath = require.resolve(process.env.PHARMAMAP_AXE || 'axe-core/axe.min.js');
+const browser = await chromium.launch({
+  ...(process.env.PHARMAMAP_CHROME ? { executablePath: process.env.PHARMAMAP_CHROME } : { channel: 'chrome' }),
+  timeout: 15000
+});
+const origin = 'https://pharmamap.test';
+const base = '/pharmamap/';
+const pages = ['mapa', 'inventario', 'interacciones', 'sintomas', 'sustancias', 'comparador'];
+const mime = { '.html': 'text/html', '.css': 'text/css', '.mjs': 'text/javascript', '.json': 'application/json' };
+const errors = [];
+const violations = [];
+let scans = 0;
+const bound = async (page, label) => {
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, label);
+};
+const press = (page, id) => page.locator(id).press('Enter');
+
+async function browserPage(width, height, theme, standalone = false) {
+  const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce' });
+  await context.addInitScript(value => localStorage.setItem('pharmamap-theme', value), theme);
+  await context.route('**/*', async route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== origin || !url.pathname.startsWith(base)) return route.abort();
+    const path = url.pathname.slice(base.length) || 'index.html';
+    if (!/^(index\.html|data\/[-\w]+\.json|src\/[-\w]+\.(mjs|css))$/.test(path)) return route.fulfill({ status: 404, body: '' });
+    const resource = standalone && path === 'index.html' ? '../../PharmaMap.html' : '../dist/' + path;
+    await route.fulfill({ body: await readFile(new URL(resource, import.meta.url)),
+      contentType: mime[extname(path)] + '; charset=utf-8' });
+  });
+  const page = await context.newPage();
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(origin + base);
+  await page.locator('#filter-').waitFor();
+  return page;
+}
+
+async function openView(page, view) {
+  await page.locator('nav a[href="#' + view + '"]').click();
+  await page.locator('nav a[aria-current="page"][href="#' + view + '"]').waitFor();
+}
+
+async function populate(page, view) {
+  if (view === 'inventario') await page.getByRole('button', { name: /escitalopram/i }).click();
+  if (view === 'interacciones') {
+    for (const drug of ['Escitalopram', 'Haloperidol', 'Diazepam']) await page.getByRole('checkbox', { name: drug, exact: true }).check();
+    await page.getByRole('button', { name: /escitalopram y haloperidol/i }).click();
+  }
+  if (view === 'comparador') {
+    const selectors = page.locator('#comparison-selectors select');
+    for (const [i, id] of ['olanzapina', 'carbonato-de-litio', 'lamotrigina', 'zolpidem'].entries()) await selectors.nth(i).selectOption(id);
+  }
+}
+
+async function scan(page, label) {
+  await page.addScriptTag({ path: axePath });
+  const result = await page.evaluate(() => window.axe.run({ runOnly: { type: 'tag',
+    values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22a', 'wcag22aa'] } }));
+  scans++;
+  for (const finding of result.violations) violations.push({ label, rule: finding.id,
+    nodes: finding.nodes.slice(0, 6).map(node => ({ target: node.target, detail: node.failureSummary })) });
+}
+
+try {
+  for (const [width, height, theme] of [[1280, 900, 'dark'], [1280, 900, 'light'], [320, 800, 'dark']]) {
+    const page = await browserPage(width, height, theme);
+    for (const view of pages) {
+      const label = [theme, width, view].join('/');
+      await openView(page, view);
+      await populate(page, view);
+      await bound(page, label);
+      await scan(page, label);
+      if (view === 'interacciones') {
+        await page.locator('#interaction-graph-tab').click();
+        await page.locator('.pair-edge').waitFor({ state: 'attached' });
+        await bound(page, label + '/grafo');
+        await scan(page, label + '/grafo');
+      }
+    }
+    await page.context().close();
+  }
+
+  const page = await browserPage(1280, 900, 'dark', true);
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement.className), 'skip');
+  await page.keyboard.press('Enter');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'main');
+  await openView(page, 'sintomas');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'title');
+  await page.locator('.skip').focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await page.evaluate(() => location.hash), '#sintomas');
+
+  await openView(page, 'mapa');
+  const initial = await page.locator('#world').evaluate(el => el.style.transform);
+  await press(page, '[data-pan="right"]');
+  assert.notEqual(await page.locator('#world').evaluate(el => el.style.transform), initial);
+  await page.locator('#map').press('ArrowLeft');
+  assert.equal(await page.locator('#world').evaluate(el => el.style.transform), initial);
+  await page.locator('#nodes button[aria-expanded]').first().press('Enter');
+  await page.locator('#nodes button[aria-pressed]').first().press('Enter');
+  assert.equal(await page.locator('#detail-title').count(), 1);
+
+  await openView(page, 'interacciones');
+  await populate(page, 'interacciones');
+  await press(page, '#interaction-graph-tab');
+  await page.locator('.pair-link').press('Enter');
+  assert.equal(await page.evaluate(() => document.activeElement.tagName), 'H3');
+
+  await openView(page, 'sustancias');
+  await page.locator('#substance-select').selectOption('pasta-base');
+  assert.match(await page.locator('#substance-relations').innerText(), /Extrapolación farmacológica/);
+
+  await page.addStyleTag({ content: 'html{font-size:200%} *{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important} p{margin-bottom:2em!important}' });
+  for (const view of pages) {
+    await openView(page, view);
+    if (view === 'comparador') await populate(page, view);
+    await bound(page, 'texto al 200 % y espaciado ajustado/' + view);
+  }
+  await page.context().close();
+  console.log(JSON.stringify({ chromium: browser.version(), scans, violations, errors }, null, 2));
+  assert.deepEqual(errors, []);
+  assert.deepEqual(violations, []);
+} finally {
+  await browser.close();
+}
+
+

@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "year": 2024,
+  "jurisdiction": "CL",
+  "source": "Inventario COSAM 2024 facilitado para PharmaMap",
+  "presentations": [
+    {
+      "id": "fluoxetina-20-20",
+      "drugId": "fluoxetina",
+      "strengthMg": 20,
+      "tabletsPerBox": 20
+    },
+    {
+      "id": "sertralina-50-10",
+      "drugId": "sertralina",
+      "strengthMg": 50,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "sertralina-100-30",
+      "drugId": "sertralina",
+      "strengthMg": 100,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "paroxetina-20-10",
+      "drugId": "paroxetina",
+      "strengthMg": 20,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "venlafaxina-75-10",
+      "drugId": "venlafaxina",
+      "strengthMg": 75,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "venlafaxina-150-30",
+      "drugId": "venlafaxina",
+      "strengthMg": 150,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "escitalopram-10-10",
+      "drugId": "escitalopram",
+      "strengthMg": 10,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "escitalopram-20-30",
+      "drugId": "escitalopram",
+      "strengthMg": 20,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "mirtazapina-30-30",
+      "drugId": "mirtazapina",
+      "strengthMg": 30,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "trazodona-100-28",
+      "drugId": "trazodona",
+      "strengthMg": 100,
+      "tabletsPerBox": 28
+    },
+    {
+      "id": "citalopram-20-30",
+      "drugId": "citalopram",
+      "strengthMg": 20,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "bupropion-150-10",
+      "drugId": "bupropion",
+      "strengthMg": 150,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "clomipramina-25-20",
+      "drugId": "clomipramina",
+      "strengthMg": 25,
+      "tabletsPerBox": 20
+    },
+    {
+      "id": "risperidona-1-30",
+      "drugId": "risperidona",
+      "strengthMg": 1,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "risperidona-3-30",
+      "drugId": "risperidona",
+      "strengthMg": 3,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "aripiprazol-10-30",
+      "drugId": "aripiprazol",
+      "strengthMg": 10,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "aripiprazol-15-30",
+      "drugId": "aripiprazol",
+      "strengthMg": 15,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "quetiapina-25-30",
+      "drugId": "quetiapina",
+      "strengthMg": 25,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "quetiapina-100-30",
+      "drugId": "quetiapina",
+      "strengthMg": 100,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "quetiapina-200-24",
+      "drugId": "quetiapina",
+      "strengthMg": 200,
+      "tabletsPerBox": 24
+    },
+    {
+      "id": "olanzapina-5-30",
+      "drugId": "olanzapina",
+      "strengthMg": 5,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "olanzapina-10-30",
+      "drugId": "olanzapina",
+      "strengthMg": 10,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "haloperidol-1-40",
+      "drugId": "haloperidol",
+      "strengthMg": 1,
+      "tabletsPerBox": 40
+    },
+    {
+      "id": "lamotrigina-100-10",
+      "drugId": "lamotrigina",
+      "strengthMg": 100,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "acido-valproico-250-10",
+      "drugId": "acido-valproico",
+      "strengthMg": 250,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "acido-valproico-500-10",
+      "drugId": "acido-valproico",
+      "strengthMg": 500,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "carbamazepina-200-10",
+      "drugId": "carbamazepina",
+      "strengthMg": 200,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "topiramato-100-30",
+      "drugId": "topiramato",
+      "strengthMg": 100,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "clonazepam-0.5-30",
+      "drugId": "clonazepam",
+      "strengthMg": 0.5,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "clonazepam-2-30",
+      "drugId": "clonazepam",
+      "strengthMg": 2,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "lorazepam-2-30",
+      "drugId": "lorazepam",
+      "strengthMg": 2,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "diazepam-10-20",
+      "drugId": "diazepam",
+      "strengthMg": 10,
+      "tabletsPerBox": 20
+    },
+    {
+      "id": "eszopiclona-3-30",
+      "drugId": "eszopiclona",
+      "strengthMg": 3,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "zolpidem-10-30",
+      "drugId": "zolpidem",
+      "strengthMg": 10,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "zopiclona-7.5-30",
+      "drugId": "zopiclona",
+      "strengthMg": 7.5,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "carbonato-de-litio-300-50",
+      "drugId": "carbonato-de-litio",
+      "strengthMg": 300,
+      "tabletsPerBox": 50
+    },
+    {
+      "id": "trihexifenidilo-2-10",
+      "drugId": "trihexifenidilo",
+      "strengthMg": 2,
+      "tabletsPerBox": 10
+    },
+    {
+      "id": "disulfiram-500-10",
+      "drugId": "disulfiram",
+      "strengthMg": 500,
+      "tabletsPerBox": 10
+    }
+  ]
+}

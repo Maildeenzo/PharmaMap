@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Atlas farmacológico educativo del inventario COSAM 2024.">
+<meta name="color-scheme" content="dark light">
+<title>PharmaMap · Atlas farmacológico</title>
+<link rel="stylesheet" href="./src/style.css">
+<script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="top"><a class="brand" href="#mapa"><span class="mark" aria-hidden="true">✣</span> PharmaMap</a>
+<nav aria-label="Navegación principal"><a href="#mapa">Mapa</a><a href="#inventario">Inventario</a><a href="#interacciones">Interacciones</a><a href="#sintomas">Síntomas</a><a href="#sustancias">Sustancias</a><a href="#comparador">Comparador</a></nav>
+<button id="theme" type="button">Tema claro</button></header>
+<main id="main" tabindex="-1">
+<div class="intro"><p class="eyebrow">COSAM · CHILE · 2024</p><h1 id="title" tabindex="-1">Mapa farmacológico</h1>
+<p id="subtitle">Explora el inventario por familia y consulta la ficha de cada principio activo.</p></div>
+<div class="notice">Herramienta educativa. Las presentaciones corresponden al inventario de referencia de 2024. La disponibilidad actual requiere confirmación local. Validación clínica profesional pendiente.</div>
+<div class="workspace" id="catalog-workspace">
+<aside class="sidebar" aria-label="Exploración del inventario">
+<label for="search">Buscar principio activo</label>
+<input id="search" type="search" placeholder="Ej. escitalopram" autocomplete="off">
+<div id="matches" hidden></div>
+<h2>Familias</h2><div id="filters"></div>
+</aside>
+<section class="surface" aria-label="Vista de exploración">
+<div class="surface-header"><div><h2 id="view-title">Red de familias</h2><span id="stats"></span></div><div id="map-tools">
+<button id="out" type="button" aria-label="Alejar">−</button><button id="in" type="button" aria-label="Acercar">+</button><button id="reset" type="button">Restablecer</button>
+</div></div>
+<div id="map-pan" role="group" aria-label="Desplazar el mapa">
+<button type="button" data-pan="left" aria-label="Mover mapa a la izquierda">←</button>
+<button type="button" data-pan="up" aria-label="Mover mapa hacia arriba">↑</button>
+<button type="button" data-pan="down" aria-label="Mover mapa hacia abajo">↓</button>
+<button type="button" data-pan="right" aria-label="Mover mapa a la derecha">→</button>
+</div>
+<div id="map" role="region" tabindex="0" aria-label="Grafo farmacológico" aria-describedby="map-help"><div id="world"><canvas aria-hidden="true"></canvas><div id="nodes"></div></div></div>
+<div id="inventory" hidden></div><p id="map-help">Selecciona una familia para expandirla. Desplaza el mapa con los botones, las flechas del teclado o arrastrando el fondo.</p>
+</section>
+<aside class="detail" id="detail" aria-label="Ficha farmacológica"></aside>
+</div>
+<div id="interaction-workspace" class="explore-layout" hidden>
+  <aside class="surface explore-picker" aria-labelledby="medication-selection">
+    <h2 id="medication-selection">Principios activos</h2>
+    <label for="interaction-search">Filtrar medicamentos</label>
+    <input type="search" id="interaction-search" placeholder="Ej. lamotrigina" autocomplete="off">
+    <div id="interaction-picker"></div>
+    <button type="button" id="interaction-clear">Limpiar selección</button>
+  </aside>
+  <section class="surface explore-content" aria-label="Resultados de interacciones">
+    <p class="clinical-note">La evaluación por pares no descarta riesgos acumulativos en polifarmacia. «No evaluado» indica que PharmaMap carece de un registro para ese par.</p>
+    <div class="explore-bar">
+      <p id="interaction-count" role="status"></p>
+      <div class="explore-toggle" role="group" aria-label="Vista de interacciones">
+        <button id="interaction-matrix-tab" type="button" aria-pressed="true" aria-controls="interaction-matrix">Matriz</button>
+        <button id="interaction-graph-tab" type="button" aria-pressed="false" aria-controls="interaction-graph">Grafo</button>
+      </div>
+    </div>
+    <div id="interaction-selected" class="explore-chips" aria-label="Medicamentos seleccionados"></div>
+    <div id="interaction-matrix"></div>
+    <div id="interaction-graph" hidden></div>
+    <section class="pair-detail" id="interaction-detail" aria-label="Detalle del par"></section>
+  </section>
+</div>
+<section id="symptom-workspace" class="surface explore-content" aria-label="Buscador inverso de síntomas" hidden>
+  <p class="clinical-note">Las asociaciones proceden de documentos consultados. Este buscador no determina la causa de un síntoma ni estima su probabilidad individual.</p>
+  <div class="symptom-controls">
+    <div><label for="symptom-search">Manifestación clínica</label><input type="search" id="symptom-search" placeholder="Ej. somnolencia" autocomplete="off"></div>
+    <div><label for="symptom-context">Contexto</label><select id="symptom-context"><option value="">Todos los contextos</option></select></div>
+  </div>
+  <div id="symptom-shortcuts" class="explore-chips" aria-label="Manifestaciones iniciales"></div>
+  <p id="symptom-count" role="status"></p>
+  <div id="symptom-results"></div>
+</section>
+<section id="substance-workspace" class="surface explore-content" aria-label="Relaciones con sustancias psicoactivas" hidden>
+  <p class="clinical-note">La evidencia directa se limita a la exposición descrita en la fuente. Las extrapolaciones se señalan con su fundamento y sus límites.</p>
+  <div class="symptom-controls">
+    <div><label for="substance-select">Sustancia</label><select id="substance-select"></select></div>
+    <div><label for="substance-evidence">Tipo de evidencia</label><select id="substance-evidence"><option value="">Todos los tipos</option></select></div>
+  </div>
+  <p id="substance-context-note" class="muted"></p>
+  <p id="substance-count" role="status"></p>
+  <div class="substance-grid"><div id="substance-network"></div><div id="substance-relations" aria-label="Detalle de relaciones"></div></div>
+</section>
+<section id="comparison-workspace" class="surface explore-content" aria-label="Comparador de medicamentos" hidden>
+  <p class="clinical-note">Compara contenido documentado de las fichas. La cobertura y la jurisdicción se muestran por medicamento. La tabla no ordena los medicamentos por eficacia o seguridad.</p>
+  <div id="comparison-selectors" class="comparison-selectors">
+    <label>Medicamento 1 <select><option value="">Seleccionar medicamento</option></select></label>
+    <label>Medicamento 2 <select><option value="">Seleccionar medicamento</option></select></label>
+    <label>Medicamento 3 <select><option value="">Seleccionar medicamento</option></select></label>
+    <label>Medicamento 4 <select><option value="">Seleccionar medicamento</option></select></label>
+  </div>
+  <p id="comparison-count" role="status"></p>
+  <div id="comparison-table"></div>
+</section>
+<footer><span>PharmaMap · Atlas farmacológico educativo</span><span>COSAM 2024 · Chile</span></footer>
+<p class="sr-only" aria-live="polite" id="announcement"></p><p id="error" role="alert" hidden></p>
+</main></body></html>
+
+
+

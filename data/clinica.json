@@ -1,0 +1,3432 @@
+{
+  "version": 4,
+  "profiles": [
+    {
+      "drugId": "risperidona",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "aripiprazol",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "fluoxetina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "sertralina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "quetiapina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "eszopiclona",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "paroxetina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "olanzapina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "lamotrigina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "venlafaxina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "escitalopram",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "acido-valproico",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "carbamazepina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "mirtazapina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "clonazepam",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "trazodona",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "zolpidem",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "topiramato",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "haloperidol",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "lorazepam",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "carbonato-de-litio",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "citalopram",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "disulfiram",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "trihexifenidilo",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "bupropion",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "zopiclona",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "clomipramina",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "diazepam",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-10"
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "disulfiram-mechanism",
+      "drugId": "disulfiram",
+      "field": "mechanism",
+      "summary": "Inhibe de forma irreversible la aldehído deshidrogenasa. Si se consume alcohol, se acumula acetaldehído y puede aparecer la reacción disulfiram-alcohol.",
+      "jurisdiction": "ES",
+      "sourceSection": "5.1 Propiedades farmacodinámicas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "aemps-antabus"
+      ]
+    },
+    {
+      "id": "sertralina-fase4-mechanism",
+      "drugId": "sertralina",
+      "field": "mechanism",
+      "summary": "Inhibe selectivamente la recaptación de serotonina. La ficha describe efectos mucho menores sobre la recaptación de noradrenalina y dopamina.",
+      "referenceIds": [
+        "cima-sertralina-50"
+      ],
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "escitalopram-fase4-mechanism",
+      "drugId": "escitalopram",
+      "field": "mechanism",
+      "summary": "Inhibe selectivamente la recaptación de serotonina mediante unión de alta afinidad al sitio primario del transportador.",
+      "referenceIds": [
+        "cima-escitalopram"
+      ],
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "aripiprazol-fase4-mechanism",
+      "drugId": "aripiprazol",
+      "field": "mechanism",
+      "summary": "Se propone que actúa como agonista parcial de receptores D₂ y 5-HT₁A y como antagonista de receptores 5-HT₂A.",
+      "referenceIds": [
+        "cima-ari-tractiva"
+      ],
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "olanzapina-fase4-mechanism",
+      "drugId": "olanzapina",
+      "field": "mechanism",
+      "summary": "Presenta afinidad por receptores serotoninérgicos, dopaminérgicos y de otros sistemas. Los estudios farmacológicos citados describen antagonismo serotoninérgico y dopaminérgico.",
+      "referenceIds": [
+        "cima-olanzapina-zyprexa"
+      ],
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "lamotrigina-fase4-mechanism",
+      "drugId": "lamotrigina",
+      "field": "mechanism",
+      "summary": "Los estudios sugieren bloqueo de canales de sodio dependientes de voltaje y menor liberación de glutamato. El mecanismo terapéutico en trastorno bipolar sigue sin establecerse.",
+      "referenceIds": [
+        "cima-lamictal-100"
+      ],
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "zolpidem-fase4-mechanism",
+      "drugId": "zolpidem",
+      "field": "mechanism",
+      "summary": "Actúa preferentemente en receptores omega de tipo BZ₁ del complejo GABA, que modula la apertura del canal de cloruro.",
+      "referenceIds": [
+        "isp-zolpidem-opioides"
+      ],
+      "sourceSection": "Farmacodinamia y mecanismo de acción",
+      "jurisdiction": "CL",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "carbonato-de-litio-fase4-mechanism",
+      "drugId": "carbonato-de-litio",
+      "field": "mechanism",
+      "summary": "El mecanismo por el que el litio estabiliza el estado de ánimo permanece sin establecerse. La ficha recoge hipótesis farmacológicas.",
+      "referenceIds": [
+        "cima-litio-plenur"
+      ],
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    }
+  ],
+  "indications": [
+    {
+      "id": "risperidona-authorized",
+      "drugId": "risperidona",
+      "field": "authorized",
+      "summary": "Esquizofrenia en tratamiento agudo y de mantenimiento. La ficha también contempla el tratamiento a corto plazo de manía aguda o episodios mixtos del trastorno bipolar, en monoterapia o como coadyuvante de estabilizadores del ánimo.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-28293-24"
+      ]
+    },
+    {
+      "id": "aripiprazol-authorized",
+      "drugId": "aripiprazol",
+      "field": "authorized",
+      "summary": "Esquizofrenia en adultos. Episodios maníacos agudos o mixtos del trastorno bipolar en adultos, en monoterapia o como coadyuvante de litio o valproato.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-28524-24"
+      ]
+    },
+    {
+      "id": "fluoxetina-authorized",
+      "drugId": "fluoxetina",
+      "field": "authorized",
+      "summary": "Episodios depresivos mayores y trastorno obsesivo-compulsivo.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-467-23"
+      ]
+    },
+    {
+      "id": "sertralina-authorized",
+      "drugId": "sertralina",
+      "field": "authorized",
+      "summary": "Tratamiento del trastorno depresivo mayor.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-14271-24"
+      ]
+    },
+    {
+      "id": "quetiapina-authorized",
+      "drugId": "quetiapina",
+      "field": "authorized",
+      "summary": "Esquizofrenia. En el trastorno bipolar, episodios maníacos moderados a graves, episodios depresivos mayores y prevención de recurrencias en quienes respondieron previamente a quetiapina.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-23743-23"
+      ]
+    },
+    {
+      "id": "eszopiclona-authorized",
+      "drugId": "eszopiclona",
+      "field": "authorized",
+      "summary": "Insomnio transitorio o crónico.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-22496-26"
+      ]
+    },
+    {
+      "id": "paroxetina-authorized",
+      "drugId": "paroxetina",
+      "field": "authorized",
+      "summary": "Depresión, trastorno obsesivo-compulsivo, ansiedad social, crisis de pánico con o sin agorafobia, ansiedad generalizada y trastorno por estrés postraumático. La ficha especifica en qué casos incluye prevención de recurrencias.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-19318-22"
+      ]
+    },
+    {
+      "id": "olanzapina-authorized",
+      "drugId": "olanzapina",
+      "field": "authorized",
+      "summary": "Esquizofrenia, incluida la continuación en personas con respuesta inicial. En el trastorno bipolar I, episodios maníacos o mixtos agudos en monoterapia o como coadyuvante de litio o valproato, y tratamiento de mantenimiento.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-27003-22"
+      ]
+    },
+    {
+      "id": "lamotrigina-authorized",
+      "drugId": "lamotrigina",
+      "field": "authorized",
+      "summary": "Tratamiento coadyuvante de crisis focales y de determinadas crisis generalizadas en personas de 2 años o más, incluidas las tónico-clónicas y las asociadas al síndrome de Lennox-Gastaut. La ficha contempla además situaciones específicas de monoterapia en adultos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-27951-23"
+      ]
+    },
+    {
+      "id": "venlafaxina-authorized",
+      "drugId": "venlafaxina",
+      "field": "authorized",
+      "summary": "Depresión mayor, con o sin ansiedad, y prevención de recaídas o recurrencias. También contempla ansiedad generalizada, ansiedad social y trastorno de pánico con o sin agorafobia.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-26005-26"
+      ]
+    },
+    {
+      "id": "escitalopram-authorized",
+      "drugId": "escitalopram",
+      "field": "authorized",
+      "summary": "Depresión y mantenimiento para prevenir recaídas. La ficha también incluye pánico con o sin agorafobia, ansiedad social, ansiedad generalizada y trastorno obsesivo-compulsivo.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-24639-24"
+      ]
+    },
+    {
+      "id": "acido-valproico-authorized",
+      "drugId": "acido-valproico",
+      "field": "authorized",
+      "summary": "Crisis de ausencia simples o complejas, como tratamiento único o combinado, y epilepsias tónico-clónicas.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-15806-21"
+      ]
+    },
+    {
+      "id": "carbamazepina-authorized",
+      "drugId": "carbamazepina",
+      "field": "authorized",
+      "summary": "Pacientes con respuesta insuficiente a otros anticonvulsivantes. También se indica para el dolor por neuralgia del trigémino o del glosofaríngeo.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-27948-23"
+      ]
+    },
+    {
+      "id": "mirtazapina-authorized",
+      "drugId": "mirtazapina",
+      "field": "authorized",
+      "summary": "Episodios de depresión mayor en adultos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-26383-21"
+      ]
+    },
+    {
+      "id": "clonazepam-authorized",
+      "drugId": "clonazepam",
+      "field": "authorized",
+      "summary": "Determinadas formas de epilepsia, en monoterapia o como coadyuvante. La ficha incluye ausencias, síndrome de Lennox-Gastaut, crisis acinéticas, atónicas, mioclónicas y tónico-clónicas generalizadas. También recoge crisis de pánico.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-13246-23"
+      ]
+    },
+    {
+      "id": "trazodona-authorized",
+      "drugId": "trazodona",
+      "field": "authorized",
+      "summary": "Episodios de depresión mayor, con o sin ansiedad manifiesta.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-27288-23"
+      ]
+    },
+    {
+      "id": "zolpidem-authorized",
+      "drugId": "zolpidem",
+      "field": "authorized",
+      "summary": "Tratamiento de corta duración del insomnio.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-25004-24"
+      ]
+    },
+    {
+      "id": "topiramato-authorized",
+      "drugId": "topiramato",
+      "field": "authorized",
+      "summary": "En epilepsia, tratamiento inicial en monoterapia desde los 6 años para crisis de inicio focal o crisis tónico-clónicas generalizadas primarias, dentro de las condiciones del registro.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-22379-26"
+      ]
+    },
+    {
+      "id": "haloperidol-authorized",
+      "drugId": "haloperidol",
+      "field": "authorized",
+      "summary": "Entre las indicaciones para adultos figuran esquizofrenia, trastorno esquizoafectivo y episodios maníacos moderados a graves asociados al trastorno bipolar I. La ficha especifica otras indicaciones y condiciones de uso.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-28048-24"
+      ]
+    },
+    {
+      "id": "carbonato-de-litio-authorized",
+      "drugId": "carbonato-de-litio",
+      "field": "authorized",
+      "summary": "Tratamiento y mantenimiento de episodios maníacos del trastorno bipolar I o II en pacientes mayores de 12 años.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-28317-24"
+      ]
+    },
+    {
+      "id": "citalopram-authorized",
+      "drugId": "citalopram",
+      "field": "authorized",
+      "summary": "Depresión y prevención de recurrencias, crisis de pánico con o sin agorafobia y trastorno obsesivo-compulsivo.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-17253-23"
+      ]
+    },
+    {
+      "id": "bupropion-authorized",
+      "drugId": "bupropion",
+      "field": "authorized",
+      "summary": "Episodios de depresión mayor, prevención de recaídas tras una respuesta satisfactoria y trastorno afectivo estacional.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-28158-24"
+      ]
+    },
+    {
+      "id": "zopiclona-authorized",
+      "drugId": "zopiclona",
+      "field": "authorized",
+      "summary": "Tratamiento de corta duración del insomnio en adultos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-26759-22"
+      ]
+    },
+    {
+      "id": "clomipramina-authorized",
+      "drugId": "clomipramina",
+      "field": "authorized",
+      "summary": "Entre las indicaciones citadas figuran estados depresivos de distintas causas y manifestaciones.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-27804-23"
+      ]
+    },
+    {
+      "id": "diazepam-authorized",
+      "drugId": "diazepam",
+      "field": "authorized",
+      "summary": "Ansiedad y uso coadyuvante en espasmos musculares.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-3374-25"
+      ]
+    },
+    {
+      "id": "disulfiram-authorized",
+      "drugId": "disulfiram",
+      "field": "authorized",
+      "summary": "Apoyo para mantener la sobriedad en el tratamiento de la dependencia crónica del alcohol, junto con medidas de apoyo y psicoterapia.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-1431-23"
+      ]
+    },
+    {
+      "id": "trihexifenidilo-authorized",
+      "drugId": "trihexifenidilo",
+      "field": "authorized",
+      "summary": "Síndromes parkinsonianos y determinados síntomas extrapiramidales provocados por neurolépticos, como distonía aguda y acatisia.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.1 Indicaciones terapéuticas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "aemps-artane"
+      ]
+    }
+  ],
+  "adverseEffects": [
+    {
+      "id": "disulfiram-serious",
+      "drugId": "disulfiram",
+      "field": "serious",
+      "summary": "La ficha describe casos de hepatitis fulminante y fallo hepático.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 Reacciones adversas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "aemps-antabus"
+      ]
+    },
+    {
+      "id": "lamotrigina-serious",
+      "drugId": "lamotrigina",
+      "field": "serious",
+      "summary": "Se han descrito reacciones cutáneas potencialmente mortales, entre ellas el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica.",
+      "jurisdiction": "CL",
+      "sourceSection": "Advertencias y precauciones · PDF, página 17",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-lamictal-folleto"
+      ]
+    },
+    {
+      "id": "quetiapina-serious",
+      "drugId": "quetiapina",
+      "field": "serious",
+      "summary": "El ISP advierte sobre el riesgo de síndrome serotoninérgico, potencialmente mortal, con el uso concomitante de otros medicamentos serotoninérgicos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "lorazepam-subfamily",
+      "drugId": "lorazepam",
+      "field": "subfamily",
+      "summary": "El ISP clasifica este producto como ansiolítico benzodiazepínico.",
+      "jurisdiction": "CL",
+      "sourceSection": "Descripción del producto · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-f-3983-25"
+      ]
+    },
+    {
+      "id": "risperidona-atc",
+      "drugId": "risperidona",
+      "field": "atc",
+      "summary": "N05AX08",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05AX08",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ax"
+      ]
+    },
+    {
+      "id": "aripiprazol-atc",
+      "drugId": "aripiprazol",
+      "field": "atc",
+      "summary": "N05AX12",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05AX12",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ax"
+      ]
+    },
+    {
+      "id": "fluoxetina-atc",
+      "drugId": "fluoxetina",
+      "field": "atc",
+      "summary": "N06AB03",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AB03",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ab"
+      ]
+    },
+    {
+      "id": "sertralina-atc",
+      "drugId": "sertralina",
+      "field": "atc",
+      "summary": "N06AB06",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AB06",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ab"
+      ]
+    },
+    {
+      "id": "quetiapina-atc",
+      "drugId": "quetiapina",
+      "field": "atc",
+      "summary": "N05AH04",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05AH04",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ah"
+      ]
+    },
+    {
+      "id": "eszopiclona-atc",
+      "drugId": "eszopiclona",
+      "field": "atc",
+      "summary": "N05CF04",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05CF04",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05cf"
+      ]
+    },
+    {
+      "id": "paroxetina-atc",
+      "drugId": "paroxetina",
+      "field": "atc",
+      "summary": "N06AB05",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AB05",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ab"
+      ]
+    },
+    {
+      "id": "olanzapina-atc",
+      "drugId": "olanzapina",
+      "field": "atc",
+      "summary": "N05AH03",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05AH03",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ah"
+      ]
+    },
+    {
+      "id": "lamotrigina-atc",
+      "drugId": "lamotrigina",
+      "field": "atc",
+      "summary": "N03AX09",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N03AX09",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n03ax"
+      ]
+    },
+    {
+      "id": "venlafaxina-atc",
+      "drugId": "venlafaxina",
+      "field": "atc",
+      "summary": "N06AX16",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AX16",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ax"
+      ]
+    },
+    {
+      "id": "escitalopram-atc",
+      "drugId": "escitalopram",
+      "field": "atc",
+      "summary": "N06AB10",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AB10",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ab"
+      ]
+    },
+    {
+      "id": "acido-valproico-atc",
+      "drugId": "acido-valproico",
+      "field": "atc",
+      "summary": "N03AG01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N03AG01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n03ag"
+      ]
+    },
+    {
+      "id": "carbamazepina-atc",
+      "drugId": "carbamazepina",
+      "field": "atc",
+      "summary": "N03AF01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N03AF01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n03af"
+      ]
+    },
+    {
+      "id": "mirtazapina-atc",
+      "drugId": "mirtazapina",
+      "field": "atc",
+      "summary": "N06AX11",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AX11",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ax"
+      ]
+    },
+    {
+      "id": "clonazepam-atc",
+      "drugId": "clonazepam",
+      "field": "atc",
+      "summary": "N03AE01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N03AE01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n03ae"
+      ]
+    },
+    {
+      "id": "trazodona-atc",
+      "drugId": "trazodona",
+      "field": "atc",
+      "summary": "N06AX05",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AX05",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ax"
+      ]
+    },
+    {
+      "id": "zolpidem-atc",
+      "drugId": "zolpidem",
+      "field": "atc",
+      "summary": "N05CF02",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05CF02",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05cf"
+      ]
+    },
+    {
+      "id": "topiramato-atc",
+      "drugId": "topiramato",
+      "field": "atc",
+      "summary": "N03AX11",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N03AX11",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n03ax"
+      ]
+    },
+    {
+      "id": "haloperidol-atc",
+      "drugId": "haloperidol",
+      "field": "atc",
+      "summary": "N05AD01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05AD01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ad"
+      ]
+    },
+    {
+      "id": "lorazepam-atc",
+      "drugId": "lorazepam",
+      "field": "atc",
+      "summary": "N05BA06",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05BA06",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ba"
+      ]
+    },
+    {
+      "id": "carbonato-de-litio-atc",
+      "drugId": "carbonato-de-litio",
+      "field": "atc",
+      "summary": "N05AN01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05AN01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05an"
+      ]
+    },
+    {
+      "id": "citalopram-atc",
+      "drugId": "citalopram",
+      "field": "atc",
+      "summary": "N06AB04",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AB04",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ab"
+      ]
+    },
+    {
+      "id": "disulfiram-atc",
+      "drugId": "disulfiram",
+      "field": "atc",
+      "summary": "N07BB01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N07BB01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n07bb"
+      ]
+    },
+    {
+      "id": "trihexifenidilo-atc",
+      "drugId": "trihexifenidilo",
+      "field": "atc",
+      "summary": "N04AA01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N04AA01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n04aa"
+      ]
+    },
+    {
+      "id": "bupropion-atc",
+      "drugId": "bupropion",
+      "field": "atc",
+      "summary": "N06AX12",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AX12",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06ax"
+      ]
+    },
+    {
+      "id": "zopiclona-atc",
+      "drugId": "zopiclona",
+      "field": "atc",
+      "summary": "N05CF01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05CF01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05cf"
+      ]
+    },
+    {
+      "id": "clomipramina-atc",
+      "drugId": "clomipramina",
+      "field": "atc",
+      "summary": "N06AA04",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N06AA04",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n06aa"
+      ]
+    },
+    {
+      "id": "diazepam-atc",
+      "drugId": "diazepam",
+      "field": "atc",
+      "summary": "N05BA01",
+      "jurisdiction": "INT",
+      "sourceSection": "Fila N05BA01",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "atc-n05ba"
+      ]
+    },
+    {
+      "id": "trihexifenidilo-contraindications",
+      "drugId": "trihexifenidilo",
+      "field": "contraindications",
+      "summary": "Entre las contraindicaciones de esta ficha figuran glaucoma de ángulo cerrado, cardiopatía descompensada y riesgo de retención urinaria por problemas ureoprostáticos.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.3 Contraindicaciones",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "aemps-artane"
+      ]
+    },
+    {
+      "id": "clonazepam-dependence",
+      "drugId": "clonazepam",
+      "field": "dependence",
+      "summary": "El ISP señala que el uso continuado de benzodiazepinas puede producir tolerancia y dependencia. La fuente describe un riesgo de clase.",
+      "jurisdiction": "CL",
+      "sourceSection": "Información sobre tolerancia y dependencia",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-benzodiazepinas"
+      ]
+    },
+    {
+      "id": "lorazepam-dependence",
+      "drugId": "lorazepam",
+      "field": "dependence",
+      "summary": "El ISP señala que el uso continuado de benzodiazepinas puede producir tolerancia y dependencia. La fuente describe un riesgo de clase.",
+      "jurisdiction": "CL",
+      "sourceSection": "Información sobre tolerancia y dependencia",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-benzodiazepinas"
+      ]
+    },
+    {
+      "id": "diazepam-dependence",
+      "drugId": "diazepam",
+      "field": "dependence",
+      "summary": "El ISP señala que el uso continuado de benzodiazepinas puede producir tolerancia y dependencia. La fuente describe un riesgo de clase.",
+      "jurisdiction": "CL",
+      "sourceSection": "Información sobre tolerancia y dependencia",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-benzodiazepinas"
+      ]
+    },
+    {
+      "id": "acido-valproico-precautions",
+      "drugId": "acido-valproico",
+      "field": "precautions",
+      "summary": "El ISP indica revisar periódicamente el balance entre beneficios y riesgos durante la vida fértil y reevaluarlo al planificar o confirmar un embarazo.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Seguridad durante el embarazo",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-valproato-2667"
+      ]
+    },
+    {
+      "id": "carbonato-de-litio-fase4-monitoring",
+      "drugId": "carbonato-de-litio",
+      "field": "monitoring",
+      "summary": "La ficha indica control de la litemia y contempla vigilancia de la función renal y tiroidea.",
+      "referenceIds": [
+        "cima-litio-plenur"
+      ],
+      "sourceSection": "4.2 y 4.4 · Litemia y precauciones",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "olanzapina-fase4-monitoring",
+      "drugId": "olanzapina",
+      "field": "monitoring",
+      "summary": "La ficha describe seguimiento de peso, glucemia y perfil lipídico en el contexto de sus advertencias metabólicas.",
+      "referenceIds": [
+        "cima-olanzapina-almus"
+      ],
+      "sourceSection": "4.4 · Precauciones metabólicas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "zolpidem-fase4-dependence",
+      "drugId": "zolpidem",
+      "field": "dependence",
+      "summary": "El folleto advierte que puede producir dependencia física y psicológica. El riesgo varía con la duración del tratamiento y los antecedentes de abuso de sustancias.",
+      "referenceIds": [
+        "isp-zolpidem-alcohol"
+      ],
+      "sourceSection": "Advertencias · Dependencia",
+      "jurisdiction": "CL",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "quetiapina-fase4-sedation",
+      "drugId": "quetiapina",
+      "field": "sedation",
+      "summary": "Se han descrito somnolencia y sedación, en ocasiones desde los primeros días de tratamiento.",
+      "referenceIds": [
+        "cima-quetiapina"
+      ],
+      "sourceSection": "4.4 y 4.8 · Somnolencia y reacciones adversas",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "sertralina-fase4-sedation",
+      "drugId": "sertralina",
+      "field": "sedation",
+      "summary": "Aunque un estudio en voluntarios sanos no detectó sedación, la ficha incluye somnolencia entre las reacciones adversas notificadas.",
+      "referenceIds": [
+        "cima-sertralina-50"
+      ],
+      "sourceSection": "4.8 y 5.1 · Reacciones adversas y farmacodinamia",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    },
+    {
+      "id": "carbonato-de-litio-fase4-sedation",
+      "drugId": "carbonato-de-litio",
+      "field": "sedation",
+      "summary": "La ficha recoge somnolencia y reducción de la capacidad de reacción.",
+      "referenceIds": [
+        "cima-litio-plenur"
+      ],
+      "sourceSection": "4.7 y 4.8 · Capacidad de reacción y efectos adversos",
+      "jurisdiction": "ES",
+      "reviewedOn": "2026-12-10",
+      "status": "Documentado"
+    }
+  ],
+  "drugInteractions": [
+    {
+      "drugIds": [
+        "lamotrigina",
+        "acido-valproico"
+      ],
+      "level": "major",
+      "mechanismType": "PK",
+      "mechanism": "El valproato inhibe la glucuronidación de lamotrigina.",
+      "effect": "Disminuye su aclaramiento y puede aumentar aproximadamente al doble su semivida media.",
+      "monitoring": "El folleto contempla pautas específicas para este uso concomitante. Consultar sus advertencias sobre reacciones cutáneas.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial mayor por el cambio importante de exposición descrito y el manejo específico que requiere la ficha.",
+      "jurisdiction": "CL",
+      "sourceSection": "Interacciones y advertencias · Folleto profesional",
+      "referenceIds": [
+        "isp-lamictal-interacciones",
+        "isp-lamictal-folleto"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "lamotrigina",
+        "carbamazepina"
+      ],
+      "level": "moderate",
+      "mechanismType": "PK",
+      "mechanism": "La carbamazepina induce la glucuronidación de lamotrigina.",
+      "effect": "Aumenta el metabolismo de lamotrigina y modifica su exposición.",
+      "monitoring": "El folleto incluye pautas diferenciadas para tratamientos con inductores.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial moderada por inducción clínicamente relevante descrita en el folleto.",
+      "jurisdiction": "CL",
+      "sourceSection": "Interacciones · PDF, página 23",
+      "referenceIds": [
+        "isp-lamictal-interacciones"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "fluoxetina"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "sertralina"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "paroxetina"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "escitalopram"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "citalopram"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "venlafaxina"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "clomipramina"
+      ],
+      "level": "major",
+      "mechanismType": "PD",
+      "mechanism": "La advertencia del ISP describe el riesgo por efecto serotoninérgico combinado.",
+      "effect": "Posible síndrome serotoninérgico, que puede ser mortal.",
+      "monitoring": "Si el uso conjunto está clínicamente justificado, el ISP indica vigilar especialmente al inicio y tras aumentos de dosis.",
+      "evidence": "class",
+      "basis": "Relevancia editorial mayor por el desenlace potencialmente mortal. La resolución identifica clases de antidepresivos; no aporta un estudio específico para este par.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Advertencias e interacciones",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "escitalopram",
+        "haloperidol"
+      ],
+      "level": "contraindicated",
+      "mechanismType": "PD",
+      "mechanism": "Puede sumarse el efecto de ambos fármacos sobre la prolongación del intervalo QT.",
+      "effect": "Mayor preocupación por arritmias ventriculares asociadas a prolongación del QT.",
+      "monitoring": "La fuente establece una contraindicación y no presenta la monitorización como sustituto.",
+      "evidence": "direct",
+      "basis": "Contraindicación explícita en la ficha técnica española. La ficha indica que no hay un estudio específico de la combinación.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.3 y 4.5 · Prolongación del intervalo QT",
+      "referenceIds": [
+        "cima-escitalopram"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "clomipramina",
+        "fluoxetina"
+      ],
+      "level": "major",
+      "mechanismType": "PK",
+      "mechanism": "La inhibición de CYP2D6 puede reducir la eliminación de clomipramina.",
+      "effect": "Puede aumentar la concentración plasmática de clomipramina y sus efectos adversos. La ficha advierte del riesgo de QT prolongado y torsade de pointes con concentraciones elevadas.",
+      "monitoring": null,
+      "evidence": "direct",
+      "basis": "Relevancia editorial mayor por la advertencia cardíaca que nombra este par.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Advertencias e interacciones",
+      "referenceIds": [
+        "cima-clomipramina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "clomipramina",
+        "paroxetina"
+      ],
+      "level": "major",
+      "mechanismType": "PK",
+      "mechanism": "La inhibición de CYP2D6 puede reducir la eliminación de clomipramina.",
+      "effect": "Puede aumentar la concentración plasmática de clomipramina y sus efectos adversos. La ficha advierte del riesgo de QT prolongado y torsade de pointes con concentraciones elevadas.",
+      "monitoring": null,
+      "evidence": "direct",
+      "basis": "Relevancia editorial mayor por la advertencia cardíaca que nombra este par.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Advertencias e interacciones",
+      "referenceIds": [
+        "cima-clomipramina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "clomipramina",
+        "sertralina"
+      ],
+      "level": "major",
+      "mechanismType": "PK/PD",
+      "mechanism": "La inhibición de CYP2D6 puede reducir la eliminación de clomipramina. La ficha también advierte sobre el uso con fármacos serotoninérgicos.",
+      "effect": "Puede aumentar la exposición a clomipramina. La advertencia de clase también señala posible síndrome serotoninérgico al combinarla con ISRS.",
+      "monitoring": null,
+      "evidence": "direct",
+      "basis": "Relevancia editorial mayor por el riesgo serotoninérgico de clase. El efecto farmacocinético sí se describe para el par.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Advertencias e interacciones",
+      "referenceIds": [
+        "cima-clomipramina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "carbamazepina"
+      ],
+      "level": "moderate",
+      "mechanismType": "PK",
+      "mechanism": "La inducción enzimática por carbamazepina aumenta el aclaramiento de quetiapina.",
+      "effect": "Disminuyen de forma marcada las concentraciones de quetiapina y puede reducirse su eficacia.",
+      "monitoring": "La ficha recomienda revisar el balance clínico cuando se usan inductores hepáticos.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial moderada por disminución de exposición observada en un estudio farmacocinético.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Inductores de enzimas hepáticas",
+      "referenceIds": [
+        "cima-quetiapina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "aripiprazol",
+        "fluoxetina"
+      ],
+      "level": "moderate",
+      "mechanismType": "PK",
+      "mechanism": "La ficha prevé un efecto debido a la inhibición potente de CYP2D6.",
+      "effect": "Puede aumentar la exposición a aripiprazol.",
+      "monitoring": "La ficha contempla una revisión clínica de la pauta en uso concomitante.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial moderada. La ficha nombra el par y extrapola la magnitud del efecto a partir de datos con otro inhibidor de CYP2D6.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.5 · Inhibidores de CYP2D6",
+      "referenceIds": [
+        "cima-aripiprazol"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "aripiprazol",
+        "paroxetina"
+      ],
+      "level": "moderate",
+      "mechanismType": "PK",
+      "mechanism": "La ficha prevé un efecto debido a la inhibición potente de CYP2D6.",
+      "effect": "Puede aumentar la exposición a aripiprazol.",
+      "monitoring": "La ficha contempla una revisión clínica de la pauta en uso concomitante.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial moderada. La ficha nombra el par y extrapola la magnitud del efecto a partir de datos con otro inhibidor de CYP2D6.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.5 · Inhibidores de CYP2D6",
+      "referenceIds": [
+        "cima-aripiprazol"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "disulfiram",
+        "diazepam"
+      ],
+      "level": "moderate",
+      "mechanismType": "PK",
+      "mechanism": "La ficha advierte de una interacción con benzodiazepinas que se metabolizan por vía oxidativa.",
+      "effect": "Los efectos del diazepam pueden aumentar o prolongarse.",
+      "monitoring": null,
+      "evidence": "direct",
+      "basis": "Relevancia editorial moderada por potenciación descrita en la ficha de disulfiram.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.5 · Interacciones",
+      "referenceIds": [
+        "aemps-antabus"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "topiramato",
+        "acido-valproico"
+      ],
+      "level": "major",
+      "mechanismType": "undetermined",
+      "mechanism": null,
+      "effect": "Se ha descrito hiperamonemia, con o sin encefalopatía.",
+      "monitoring": "La ficha indica vigilar signos y síntomas compatibles con hiperamonemia.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial mayor por la encefalopatía documentada con la combinación.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.5 · Asociación con topiramato",
+      "referenceIds": [
+        "cima-valproato"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "carbonato-de-litio",
+        "topiramato"
+      ],
+      "level": "major",
+      "mechanismType": "PK",
+      "mechanism": "En estudios con dosis altas de topiramato se observó un aumento de la exposición sistémica al litio.",
+      "effect": "El aumento de exposición eleva la preocupación por toxicidad por litio.",
+      "monitoring": "La ficha estadounidense indica monitorizar la litemia con dosis altas de topiramato.",
+      "evidence": "direct",
+      "basis": "Relevancia editorial mayor por el margen estrecho del litio. El ISP incluye este par en su nota de seguridad de septiembre de 2026.",
+      "jurisdiction": "US",
+      "sourceSection": "DailyMed: interacciones y farmacología clínica · ISP: nota de litio del 10-09-2026",
+      "referenceIds": [
+        "dm-topiramato",
+        "isp-litio-farmacovigilancia-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugIds": [
+        "quetiapina",
+        "acido-valproico"
+      ],
+      "level": "moderate",
+      "mechanismType": "undetermined",
+      "mechanism": null,
+      "effect": "La ficha advierte que puede aumentar el riesgo de neutropenia o leucopenia.",
+      "monitoring": null,
+      "evidence": "direct",
+      "basis": "Relevancia editorial moderada por la advertencia hematológica específica. La fuente no cuantifica el riesgo del par.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.5 · Quetiapina",
+      "referenceIds": [
+        "cima-valproato"
+      ],
+      "reviewedOn": "2026-12-10"
+    }
+  ],
+  "substances": [
+    {
+      "id": "alcohol",
+      "name": "Alcohol",
+      "note": "Separa la exposición concomitante al etanol de la retirada del alcohol."
+    },
+    {
+      "id": "cannabis",
+      "name": "Cannabis",
+      "note": "El cannabidiol farmacéutico, las preparaciones con THC y los productos de composición incierta son exposiciones diferentes."
+    },
+    {
+      "id": "cocaina",
+      "name": "Cocaína",
+      "note": "La ficha distingue las advertencias regulatorias de los resultados observados en estudios."
+    },
+    {
+      "id": "pasta-base",
+      "name": "Pasta base de cocaína",
+      "note": "Las muestras pueden contener diferentes alcaloides y otros componentes. La evidencia sobre cocaína aislada tiene un alcance limitado."
+    },
+    {
+      "id": "anfetaminas",
+      "name": "Anfetaminas y metanfetaminas",
+      "note": "La ficha separa anfetamina farmacéutica de metanfetamina; los resultados de una exposición no se trasladan automáticamente a otra."
+    },
+    {
+      "id": "opioides",
+      "name": "Opioides",
+      "note": "Las advertencias de clase no identifican el efecto o la magnitud para cada opioide concreto."
+    },
+    {
+      "id": "benzodiazepinas-no-medicas",
+      "name": "Benzodiazepinas de uso no médico",
+      "note": "El principio activo, la concentración y otros depresores presentes pueden ser desconocidos."
+    },
+    {
+      "id": "mdma",
+      "name": "MDMA",
+      "note": "Los estudios controlados de MDMA no caracterizan los productos comercializados como éxtasis ni su mezcla con otras sustancias."
+    },
+    {
+      "id": "nicotina",
+      "name": "Nicotina y humo de tabaco",
+      "note": "El humo de tabaco combustible y la nicotina aislada se presentan como exposiciones distintas."
+    },
+    {
+      "id": "cafeina",
+      "name": "Cafeína",
+      "note": "El alcance se especifica para el producto o la exposición descrita por la fuente."
+    }
+  ],
+  "substanceInteractions": [
+    {
+      "id": "alcohol-disulfiram",
+      "substanceId": "alcohol",
+      "drugId": "disulfiram",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Etanol durante el tratamiento con disulfiram",
+      "summary": "La inhibición de la aldehído deshidrogenasa favorece la acumulación de acetaldehído tras la ingesta de alcohol. La ficha describe reacciones que pueden ser graves, con hipotensión y complicaciones cardiovasculares.",
+      "basis": "La ficha de Antabus identifica explícitamente el etanol y describe la reacción.",
+      "risks": [
+        "cardiovascular"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 5.1 · Reacción disulfiram-alcohol",
+      "referenceIds": [
+        "aemps-antabus"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "alcohol-clonazepam",
+      "substanceId": "alcohol",
+      "drugId": "clonazepam",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Bebidas alcohólicas",
+      "summary": "El alcohol aumenta los efectos adversos del clonazepam sobre el sistema nervioso central, incluida la dificultad para concentrarse.",
+      "basis": "Advertencia específica en el folleto chileno consultado.",
+      "risks": [
+        "cns-depression",
+        "neuropsychiatric"
+      ],
+      "jurisdiction": "CL",
+      "sourceSection": "Interacciones · PDF, página 2",
+      "referenceIds": [
+        "isp-clona-folleto"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "alcohol-diazepam",
+      "substanceId": "alcohol",
+      "drugId": "diazepam",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Bebidas alcohólicas",
+      "summary": "La ficha describe mayor sedación por la potenciación de la depresión del sistema nervioso central.",
+      "basis": "Advertencia específica para diazepam oral con alcohol.",
+      "risks": [
+        "cns-depression"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Alcohol",
+      "referenceIds": [
+        "cima-diaze-oral"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "alcohol-zolpidem",
+      "substanceId": "alcohol",
+      "drugId": "zolpidem",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Bebidas alcohólicas",
+      "summary": "El alcohol puede potenciar la sedación y el deterioro del desempeño psicomotor con zolpidem.",
+      "basis": "Se trata de una combinación descrita en el folleto chileno y en la ficha estadounidense.",
+      "risks": [
+        "cns-depression",
+        "neuropsychiatric"
+      ],
+      "jurisdiction": "CL",
+      "sourceSection": "3.5 · Alcohol y otros depresores del SNC",
+      "referenceIds": [
+        "isp-zolpidem-alcohol",
+        "dm-zolpidem-depresores"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "alcohol-retirada-bupropion",
+      "substanceId": "alcohol",
+      "drugId": "bupropion",
+      "context": "withdrawal",
+      "evidence": "direct",
+      "exposure": "Interrupción brusca del consumo de alcohol",
+      "summary": "La ficha estadounidense contraindica bupropión en personas que atraviesan una interrupción brusca del consumo de alcohol por el riesgo de convulsiones.",
+      "basis": "Advertencia regulatoria para la situación de retirada. No describe el mismo contexto que la ingesta concomitante.",
+      "risks": [
+        "seizures"
+      ],
+      "jurisdiction": "US",
+      "sourceSection": "4 y 5.3 · Contraindicaciones y convulsiones",
+      "referenceIds": [
+        "dm-bupropion-sr"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "cbd-valproato",
+      "substanceId": "cannabis",
+      "drugId": "acido-valproico",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Cannabidiol farmacéutico (Epidyolex)",
+      "summary": "El uso junto con valproato se asocia con mayor riesgo de elevación de transaminasas. La ficha indica vigilancia hepática.",
+      "basis": "Datos para cannabidiol farmacéutico. Quedan pendientes la marihuana, el THC y productos no equivalentes.",
+      "risks": [
+        "hepatic"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.4, 4.5 y 4.8 · Lesión hepatocelular y valproato",
+      "referenceIds": [
+        "cima-cannabidiol-epidyolex"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "cocaina-bupropion",
+      "substanceId": "cocaina",
+      "drugId": "bupropion",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Consumo de cocaína durante el tratamiento",
+      "summary": "La ficha de bupropión identifica el consumo de cocaína como un factor que aumenta el riesgo de convulsiones.",
+      "basis": "Advertencia regulatoria que nombra la exposición. La fuente no cuantifica el incremento de riesgo del par.",
+      "risks": [
+        "seizures"
+      ],
+      "jurisdiction": "US",
+      "sourceSection": "5.3 · Factores asociados a convulsiones",
+      "referenceIds": [
+        "dm-bupropion-sr"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "pasta-base-bupropion",
+      "substanceId": "pasta-base",
+      "drugId": "bupropion",
+      "context": "concomitant",
+      "evidence": "extrapolation",
+      "exposure": "Pasta base de cocaína",
+      "summary": "La presencia de alcaloides de coca da fundamento a la preocupación por convulsiones, a partir de la advertencia sobre cocaína durante el uso de bupropión.",
+      "basis": "La fuente chilena documenta la composición y la ficha estadounidense advierte sobre cocaína. Estas fuentes no evalúan directamente este par ni caracterizan el riesgo de una muestra concreta.",
+      "risks": [
+        "seizures"
+      ],
+      "jurisdiction": "CL",
+      "sourceSection": "SENDA: composición · DailyMed: advertencia por cocaína",
+      "referenceIds": [
+        "senda-pasta-base",
+        "dm-bupropion-sr"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "anfetamina-sertralina",
+      "substanceId": "anfetaminas",
+      "drugId": "sertralina",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Anfetaminas citadas en la ficha de sertralina",
+      "summary": "La ficha advierte de riesgo de síndrome serotoninérgico cuando se combina sertralina con fármacos serotoninérgicos como las anfetaminas.",
+      "basis": "Advertencia de ficha técnica que nombra la clase. No estima riesgo por compuesto ni se refiere a productos de venta ilícita.",
+      "risks": [
+        "serotonergic"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Fármacos serotoninérgicos",
+      "referenceIds": [
+        "cima-sertralina-50"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "metanfetamina-sertralina",
+      "substanceId": "anfetaminas",
+      "drugId": "sertralina",
+      "context": "concomitant",
+      "evidence": "extrapolation",
+      "exposure": "Metanfetamina de uso no médico",
+      "summary": "La advertencia de clase sobre anfetaminas y sertralina plantea una preocupación serotoninérgica en este contexto.",
+      "basis": "La ficha citada no evalúa directamente la exposición no médica ni determina su composición o dosis.",
+      "risks": [
+        "serotonergic"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Advertencia de clase",
+      "referenceIds": [
+        "cima-sertralina-50"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "opioides-zolpidem",
+      "substanceId": "opioides",
+      "drugId": "zolpidem",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Opioides, como clase",
+      "summary": "El folleto del ISP advierte sobre sedación, depresión respiratoria, coma y muerte durante el uso concomitante.",
+      "basis": "La advertencia del ISP corresponde a un producto sublingual y se refiere a la clase opioide. La ficha estadounidense de comprimidos orales también advierte sobre el uso con opioides.",
+      "risks": [
+        "cns-depression",
+        "respiratory-depression"
+      ],
+      "jurisdiction": "CL",
+      "sourceSection": "Advertencia profesional · Uso con opioides",
+      "referenceIds": [
+        "isp-zolpidem-opioides",
+        "dm-zolpidem-depresores"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "opioides-diazepam",
+      "substanceId": "opioides",
+      "drugId": "diazepam",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Opioides, como clase",
+      "summary": "La combinación incrementa el riesgo de sedación, depresión respiratoria, coma y muerte por efectos aditivos sobre el sistema nervioso central.",
+      "basis": "Advertencia explícita en la ficha de diazepam oral. El documento no cuantifica el riesgo para cada opioide.",
+      "risks": [
+        "cns-depression",
+        "respiratory-depression"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Uso concomitante de opioides",
+      "referenceIds": [
+        "cima-diaze-oral"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "benzodiazepinas-nm-zolpidem",
+      "substanceId": "benzodiazepinas-no-medicas",
+      "drugId": "zolpidem",
+      "context": "concomitant",
+      "evidence": "extrapolation",
+      "exposure": "Benzodiazepinas sin supervisión, de identidad o dosis incierta",
+      "summary": "El zolpidem puede sumar su efecto depresor del sistema nervioso central al de una benzodiazepina.",
+      "basis": "La ficha cita benzodiazepinas como clase. La aplicación a productos sin verificar y a condiciones de uso no médico es una extrapolación.",
+      "risks": [
+        "cns-depression"
+      ],
+      "jurisdiction": "US",
+      "sourceSection": "5.1 y 7.1 · Depresores del SNC",
+      "referenceIds": [
+        "dm-zolpidem-depresores"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "mdma-paroxetina",
+      "substanceId": "mdma",
+      "drugId": "paroxetina",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "MDMA de composición conocida en un ensayo controlado",
+      "summary": "En un ensayo pequeño, paroxetina aumentó la exposición plasmática a MDMA y atenuó parte de sus efectos agudos.",
+      "basis": "Ensayo cruzado en 12 voluntarios varones. No estima la seguridad del consumo recreativo ni de otras mezclas.",
+      "risks": [
+        "exposure",
+        "neuropsychiatric"
+      ],
+      "jurisdiction": "INT",
+      "sourceSection": "Resumen · Resultados farmacocinéticos y farmacodinámicos",
+      "referenceIds": [
+        "pubmed-mdma-paroxetina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "mdma-fluoxetina",
+      "substanceId": "mdma",
+      "drugId": "fluoxetina",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "MDMA de composición conocida en un estudio controlado",
+      "summary": "La fluoxetina atenuó algunos efectos subjetivos y fisiológicos agudos de MDMA en el estudio.",
+      "basis": "Estudio pequeño en ocho participantes. No permite extrapolar seguridad o magnitud del efecto fuera del estudio.",
+      "risks": [
+        "neuropsychiatric"
+      ],
+      "jurisdiction": "INT",
+      "sourceSection": "Resumen · Resultados del estudio",
+      "referenceIds": [
+        "pubmed-mdma-fluoxetina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "humo-tabaco-olanzapina",
+      "substanceId": "nicotina",
+      "drugId": "olanzapina",
+      "context": "exposure-change",
+      "evidence": "direct",
+      "exposure": "Humo de tabaco combustible",
+      "summary": "El tabaquismo induce el metabolismo de olanzapina por CYP1A2, lo que puede reducir su exposición. Un cambio del hábito puede modificarla.",
+      "basis": "La evidencia corresponde a fumar tabaco. La ficha de nicotina distingue los efectos de la combustión de los de la nicotina aislada.",
+      "risks": [
+        "exposure"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.2 y 4.5 · Tabaquismo e inducción de CYP1A2",
+      "referenceIds": [
+        "cima-olanzapina-pensa",
+        "dm-nicotina-humo"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "parche-nicotina-bupropion",
+      "substanceId": "nicotina",
+      "drugId": "bupropion",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Parche transdérmico de nicotina y bupropión SR",
+      "summary": "En un ensayo comparativo, la hipertensión emergente fue más frecuente con esta combinación que en los grupos comparadores.",
+      "basis": "Los datos se refieren a un parche y a la formulación SR. No se generalizan a cigarrillos, vapeo u otras formulaciones.",
+      "risks": [
+        "cardiovascular"
+      ],
+      "jurisdiction": "US",
+      "sourceSection": "5.4 · Hipertensión con reemplazo de nicotina",
+      "referenceIds": [
+        "dm-bupropion-nicotina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "cafeina-litio",
+      "substanceId": "cafeina",
+      "drugId": "carbonato-de-litio",
+      "context": "concomitant",
+      "evidence": "direct",
+      "exposure": "Cafeína en un medicamento oral",
+      "summary": "La ficha describe aumento de la excreción urinaria de litio durante el uso simultáneo de cafeína, con posible reducción de su efecto.",
+      "basis": "Advertencia regulatoria específica. La fuente no cuantifica el efecto para café, bebidas energéticas u otras exposiciones dietéticas.",
+      "risks": [
+        "exposure"
+      ],
+      "jurisdiction": "ES",
+      "sourceSection": "4.5 · Interacción de cafeína con litio",
+      "referenceIds": [
+        "cima-cafeina-cafiaspirina"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "alcohol-zolpidem-intoxicacion",
+      "substanceId": "alcohol",
+      "drugId": "zolpidem",
+      "context": "intoxication",
+      "evidence": "direct",
+      "exposure": "Sobredosis de zolpidem con exposición concomitante a etanol",
+      "summary": "En informes de sobredosis de zolpidem solo o con depresores del SNC, entre ellos el alcohol, se describen alteraciones de conciencia que pueden llegar a coma y desenlaces mortales.",
+      "basis": "El folleto agrupa casos de zolpidem solo y casos con depresores. No permite atribuir los desenlaces al alcohol ni estimar el riesgo de la combinación.",
+      "risks": [
+        "cns-depression"
+      ],
+      "jurisdiction": "CL",
+      "sourceSection": "Sobredosis · F-25660/20",
+      "referenceIds": [
+        "isp-zolpidem-alcohol"
+      ],
+      "reviewedOn": "2026-12-10"
+    }
+  ],
+  "references": [
+    {
+      "id": "isp-f-28293-24",
+      "title": "ISP · Registro F-28293/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-28293%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Risperidona, comprimidos recubiertos de 1 mg",
+      "registration": "F-28293/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-28524-24",
+      "title": "ISP · Registro F-28524/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-28524%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Aripiprazol, comprimidos de 10 mg",
+      "registration": "F-28524/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-467-23",
+      "title": "ISP · Registro F-467/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-467%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Fluoxetina, comprimidos de 20 mg",
+      "registration": "F-467/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-14271-24",
+      "title": "ISP · Registro F-14271/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-14271%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Sertralina, comprimidos de 50 mg",
+      "registration": "F-14271/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-23743-23",
+      "title": "ISP · Registro F-23743/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-23743%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Quetiapina, comprimidos recubiertos de 25 mg",
+      "registration": "F-23743/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-22496-26",
+      "title": "ISP · Registro F-22496/26",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-22496%2F26",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Eszopiclona, comprimidos recubiertos de 3 mg",
+      "registration": "F-22496/26",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-19318-22",
+      "title": "ISP · Registro F-19318/22",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-19318%2F22",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Parodox, comprimidos recubiertos de 20 mg",
+      "registration": "F-19318/22",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-27003-22",
+      "title": "ISP · Registro F-27003/22",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-27003%2F22",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Olanzapina, comprimidos de 10 mg",
+      "registration": "F-27003/22",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-27951-23",
+      "title": "ISP · Registro F-27951/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-27951%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Lamotrigina, comprimidos de 100 mg",
+      "registration": "F-27951/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-26005-26",
+      "title": "ISP · Registro F-26005/26",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-26005%2F26",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Venlafaxina, comprimidos recubiertos de liberación prolongada de 150 mg",
+      "registration": "F-26005/26",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-24639-24",
+      "title": "ISP · Registro F-24639/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-24639%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Escitalopram, comprimidos recubiertos de 10 mg",
+      "registration": "F-24639/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-15806-21",
+      "title": "ISP · Registro F-15806/21",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-15806%2F21",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Ácido valproico, comprimidos con recubrimiento entérico de 250 mg",
+      "registration": "F-15806/21",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-27948-23",
+      "title": "ISP · Registro F-27948/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-27948%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Carbamazepina, comprimidos de 200 mg",
+      "registration": "F-27948/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-26383-21",
+      "title": "ISP · Registro F-26383/21",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-26383%2F21",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Mirtazapina, comprimidos bucodispersables de 30 mg",
+      "registration": "F-26383/21",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-13246-23",
+      "title": "ISP · Registro F-13246/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-13246%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Clonazepam, comprimidos de 0,5 mg",
+      "registration": "F-13246/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-27288-23",
+      "title": "ISP · Registro F-27288/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-27288%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Tronsalan, comprimidos recubiertos de 100 mg",
+      "registration": "F-27288/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-25004-24",
+      "title": "ISP · Registro F-25004/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25004%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Zolpidem tartrato, comprimidos recubiertos de 10 mg",
+      "registration": "F-25004/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-22379-26",
+      "title": "ISP · Registro F-22379/26",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-22379%2F26",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Topivitae, comprimidos recubiertos de 100 mg",
+      "registration": "F-22379/26",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-28048-24",
+      "title": "ISP · Registro F-28048/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-28048%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Haloperidol, comprimidos de 5 mg",
+      "registration": "F-28048/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-3983-25",
+      "title": "ISP · Registro F-3983/25",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-3983%2F25",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Lorazepam, comprimidos de 2 mg",
+      "registration": "F-3983/25",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-28317-24",
+      "title": "ISP · Registro F-28317/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-28317%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Carboron, comprimidos recubiertos de 300 mg",
+      "registration": "F-28317/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-17253-23",
+      "title": "ISP · Registro F-17253/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-17253%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Citalopram, comprimidos de 20 mg",
+      "registration": "F-17253/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-28158-24",
+      "title": "ISP · Registro F-28158/24",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-28158%2F24",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Bupropión clorhidrato, comprimidos recubiertos de liberación prolongada de 150 mg",
+      "registration": "F-28158/24",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-26759-22",
+      "title": "ISP · Registro F-26759/22",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-26759%2F22",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Zopiclona, comprimidos recubiertos de 7,5 mg",
+      "registration": "F-26759/22",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-27804-23",
+      "title": "ISP · Registro F-27804/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-27804%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Clomipramina clorhidrato, cápsulas de 25 mg",
+      "registration": "F-27804/23",
+      "registrationStatus": "Vigente con suspensión voluntaria de distribución"
+    },
+    {
+      "id": "isp-f-3374-25",
+      "title": "ISP · Registro F-3374/25",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-3374%2F25",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Diazepam, comprimidos de 10 mg",
+      "registration": "F-3374/25",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "isp-f-1431-23",
+      "title": "ISP · Registro F-1431/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-1431%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Antabus, comprimidos de 500 mg",
+      "registration": "F-1431/23",
+      "registrationStatus": "Vigente"
+    },
+    {
+      "id": "atc-n05ax",
+      "title": "Índice ATC/DDD · N05AX",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n06ab",
+      "title": "Índice ATC/DDD · N06AB",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n05ah",
+      "title": "Índice ATC/DDD · N05AH",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n05cf",
+      "title": "Índice ATC/DDD · N05CF",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CF",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n03ax",
+      "title": "Índice ATC/DDD · N03AX",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AX",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n06ax",
+      "title": "Índice ATC/DDD · N06AX",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n03ag",
+      "title": "Índice ATC/DDD · N03AG",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AG",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n03af",
+      "title": "Índice ATC/DDD · N03AF",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AF",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n03ae",
+      "title": "Índice ATC/DDD · N03AE",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AE",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n05ad",
+      "title": "Índice ATC/DDD · N05AD",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n05ba",
+      "title": "Índice ATC/DDD · N05BA",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n05an",
+      "title": "Índice ATC/DDD · N05AN",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AN",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n07bb",
+      "title": "Índice ATC/DDD · N07BB",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n04aa",
+      "title": "Índice ATC/DDD · N04AA",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N04AA",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "atc-n06aa",
+      "title": "Índice ATC/DDD · N06AA",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "aemps-artane",
+      "title": "AEMPS · Ficha técnica de Artane",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/38333/FT_38333.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Artane, comprimidos; la ficha describe las presentaciones de 2 mg y 5 mg"
+    },
+    {
+      "id": "aemps-antabus",
+      "title": "AEMPS · Ficha técnica de Antabus 250 mg",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/12723/FT_12723.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Antabus, comprimidos de 250 mg"
+    },
+    {
+      "id": "isp-lamictal-folleto",
+      "title": "ISP · Folleto profesional de Lamictal",
+      "url": "https://www.ispch.cl/sites/default/files/lamictal_%20dispersable_100mg.pdf#page=17",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "professional-leaflet",
+      "accessedOn": "2026-12-10",
+      "product": "Lamictal, comprimidos dispersables de 100 mg · F-1726/14"
+    },
+    {
+      "id": "isp-res-e2112-2026",
+      "title": "ISP · Resolución E2112/2026",
+      "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/36440_RES.%20D.D.%202112-2026.pdf#page=3",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "safety-notice",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-benzodiazepinas",
+      "title": "ISP · Información sobre benzodiazepinas",
+      "url": "https://www.ispch.cl/noticia/el-preocupante-aumento-de-incautacion-de-benzodiazepinas/",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "class-information",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-valproato-2667",
+      "title": "ISP · Resolución Exenta 2667/2016",
+      "url": "https://www.ispch.cl/sites/default/files/resolucion/2016/07/Resolucion%20Exenta%20N%202667.pdf#page=3",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "safety-notice",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-lamictal-interacciones",
+      "title": "ISP · Folleto profesional de Lamictal",
+      "url": "https://www.ispch.cl/sites/default/files/lamictal_25mg.pdf#page=23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "professional-leaflet",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-litio-farmacovigilancia-2026",
+      "title": "ISP · Nota de farmacovigilancia sobre litio",
+      "url": "https://ispch.cl/categorias-alertas/farmacovigilancia/",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "safety-notice",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "dm-topiramato",
+      "title": "DailyMed · Topiramato, comprimidos recubiertos",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fb00bd8-c49e-46ef-9d6b-1b602e1d11d8",
+      "jurisdiction": "US",
+      "publisher": "Biblioteca Nacional de Medicina de Estados Unidos",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-escitalopram",
+      "title": "AEMPS · Escitalopram Sun",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/73345/FichaTecnica_73345.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-clomipramina",
+      "title": "AEMPS · Anafranil 25 mg",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/44656/FichaTecnica_44656.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-aripiprazol",
+      "title": "AEMPS · Abilify bucodispersable",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/04276025/FT_04276025.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-quetiapina",
+      "title": "AEMPS · Quetiapina Tarbis",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/70197/FT_70197.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-valproato",
+      "title": "AEMPS · Ácido valproico Aurovitas",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/84516/FT_84516.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-topiramato",
+      "title": "AEMPS · Topiramato Qualigen",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/70890/FichaTecnica_70890.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-olanzapina",
+      "title": "AEMPS · Olanzapina Sandoz",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/73620/FichaTecnica_73620.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-zolpidem",
+      "title": "AEMPS · Zolpidem Vir",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/64407/FichaTecnica_64407.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-venlafaxina",
+      "title": "AEMPS · Venlafaxina Sandoz",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/75154/FichaTecnica_75154.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-diazepam",
+      "title": "AEMPS · Stesolid, diazepam rectal",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/58000/FichaTecnica_58000.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-cannabidiol-epidyolex",
+      "title": "AEMPS · Epidyolex",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/1191389001/",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Epidyolex, cannabidiol en solución oral"
+    },
+    {
+      "id": "cima-diaze-oral",
+      "title": "AEMPS · Diazepam Aurovitas",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/81514/FichaTecnica_81514.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Diazepam Aurovitas, comprimidos de 5 mg"
+    },
+    {
+      "id": "cima-sertralina-50",
+      "title": "AEMPS · Sertralina Sandoz",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/66169/FichaTecnica_66169.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Sertralina Sandoz, comprimidos de 50 mg"
+    },
+    {
+      "id": "cima-litio-plenur",
+      "title": "AEMPS · Plenur",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/48932",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Plenur, carbonato de litio de liberación modificada"
+    },
+    {
+      "id": "cima-olanzapina-pensa",
+      "title": "AEMPS · Olanzapina Pensa",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/75199/FichaTecnica_75199.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Olanzapina Pensa, comprimidos bucodispersables de 10 mg"
+    },
+    {
+      "id": "cima-cafeina-cafiaspirina",
+      "title": "AEMPS · Cafiaspirina",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/8701/FT_8701.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Cafiaspirina, ácido acetilsalicílico y cafeína"
+    },
+    {
+      "id": "cima-lamictal-100",
+      "title": "AEMPS · Lamictal",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/61568/FichaTecnica_61568.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Lamictal, comprimidos masticables o dispersables de 100 mg"
+    },
+    {
+      "id": "cima-ari-tractiva",
+      "title": "AEMPS · Tractiva",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/81063/FichaTecnica_81063.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Tractiva, aripiprazol en comprimidos de 5 mg"
+    },
+    {
+      "id": "dm-bupropion-sr",
+      "title": "DailyMed · Bupropión clorhidrato",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2563ea9f-6e29-2747-e054-00144ff88e88",
+      "jurisdiction": "US",
+      "publisher": "DailyMed · Biblioteca Nacional de Medicina de Estados Unidos",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "dm-bupropion-nicotina",
+      "title": "DailyMed · Bupropión SR y parches de nicotina",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=439a7e93-f578-434f-943f-4b93c35450f5",
+      "jurisdiction": "US",
+      "publisher": "DailyMed · Biblioteca Nacional de Medicina de Estados Unidos",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "dm-zolpidem-depresores",
+      "title": "DailyMed · Zolpidem, comprimidos",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eaca34da-2b12-4dd4-91b5-a8446c7bd41e",
+      "jurisdiction": "US",
+      "publisher": "DailyMed · Biblioteca Nacional de Medicina de Estados Unidos",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-clona-folleto",
+      "title": "ISP · Folleto para pacientes de clonazepam",
+      "url": "https://ispch.cl/sites/default/files/5_agencia_reguladora/folletos/doc/Clonazepam2.pdf#page=2",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "patient-leaflet",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-zolpidem-opioides",
+      "title": "ISP · Folleto profesional de zolpidem F-26520",
+      "url": "https://www.ispch.cl/wp-content/uploads/2022/01/F-26520.pdf#page=3",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "professional-leaflet",
+      "accessedOn": "2026-12-10",
+      "product": "Zolpidem sublingual · F-26520"
+    },
+    {
+      "id": "senda-pasta-base",
+      "title": "SENDA · Pasta base de cocaína",
+      "url": "https://www.senda.gob.cl/informacion-droga/pasta-base/",
+      "jurisdiction": "CL",
+      "publisher": "Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol",
+      "kind": "government-information",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "pubmed-mdma-paroxetina",
+      "title": "Farré et al. · Paroxetina y MDMA (2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17890444/",
+      "jurisdiction": "INT",
+      "publisher": "Journal of Pharmacology and Experimental Therapeutics · PubMed",
+      "kind": "controlled-study",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "pubmed-mdma-fluoxetina",
+      "title": "Tancer y Johanson · Fluoxetina y MDMA (2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17047932/",
+      "jurisdiction": "INT",
+      "publisher": "Psychopharmacology · PubMed",
+      "kind": "controlled-study",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "dm-nicotina-humo",
+      "title": "AEMPS · Ficha técnica sobre nicotina y tabaquismo",
+      "url": "https://cima.aemps.es/cima/pdfs/es/ft/57736/57736_ft.pdf#page=5",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "isp-zolpidem-alcohol",
+      "title": "ISP · Folleto profesional de zolpidem F-25660/20",
+      "url": "https://www.ispch.cl/sites/default/files/monografias/septiembre2020/F-25660-20.pdf#page=9",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "professional-leaflet",
+      "accessedOn": "2026-12-10"
+    },
+    {
+      "id": "cima-olanzapina-almus",
+      "title": "AEMPS · Olanzapina Almus",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/71152/FichaTecnica_71152.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Olanzapina Almus, comprimidos recubiertos de 5 mg"
+    },
+    {
+      "id": "cima-olanzapina-zyprexa",
+      "title": "AEMPS · Zyprexa Velotab",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/99125004/FT_99125004.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-10",
+      "product": "Zyprexa Velotab, olanzapina en comprimidos bucodispersables"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "somnolencia",
+      "name": "Somnolencia",
+      "aliases": [
+        "sueño diurno"
+      ]
+    },
+    {
+      "id": "insomnio",
+      "name": "Insomnio",
+      "aliases": [
+        "dificultad para dormir",
+        "insomnio de rebote"
+      ]
+    },
+    {
+      "id": "fatiga",
+      "name": "Fatiga",
+      "aliases": [
+        "cansancio",
+        "astenia"
+      ]
+    },
+    {
+      "id": "irritabilidad",
+      "name": "Irritabilidad",
+      "aliases": []
+    },
+    {
+      "id": "ansiedad",
+      "name": "Ansiedad",
+      "aliases": [
+        "nerviosismo"
+      ]
+    },
+    {
+      "id": "acatisia",
+      "name": "Acatisia",
+      "aliases": [
+        "akatisia",
+        "inquietud motora"
+      ]
+    },
+    {
+      "id": "agitacion",
+      "name": "Agitación",
+      "aliases": [
+        "agitación psicomotora"
+      ]
+    },
+    {
+      "id": "temblor",
+      "name": "Temblor",
+      "aliases": []
+    },
+    {
+      "id": "deterioro-cognitivo",
+      "name": "Deterioro cognitivo",
+      "aliases": [
+        "memoria",
+        "amnesia",
+        "bradifrenia"
+      ]
+    },
+    {
+      "id": "concentracion",
+      "name": "Dificultades de concentración",
+      "aliases": [
+        "atención",
+        "dificultad para concentrarse"
+      ]
+    },
+    {
+      "id": "embotamiento-emocional",
+      "name": "Embotamiento emocional",
+      "aliases": [
+        "insensibilidad emocional",
+        "emociones adormecidas"
+      ]
+    },
+    {
+      "id": "disfuncion-sexual",
+      "name": "Disfunción sexual",
+      "aliases": [
+        "libido",
+        "anorgasmia",
+        "eyaculación"
+      ]
+    },
+    {
+      "id": "apetito",
+      "name": "Alteraciones del apetito",
+      "aliases": [
+        "hambre",
+        "anorexia"
+      ]
+    },
+    {
+      "id": "aumento-peso",
+      "name": "Aumento de peso",
+      "aliases": [
+        "ganancia ponderal"
+      ]
+    },
+    {
+      "id": "hipotension-ortostatica",
+      "name": "Hipotensión ortostática",
+      "aliases": [
+        "hipotensión postural"
+      ]
+    },
+    {
+      "id": "extrapiramidales",
+      "name": "Síntomas extrapiramidales",
+      "aliases": [
+        "parkinsonismo",
+        "discinesia",
+        "distonía"
+      ]
+    },
+    {
+      "id": "metabolicas",
+      "name": "Alteraciones metabólicas",
+      "aliases": [
+        "hiperglucemia",
+        "glucosa",
+        "colesterol",
+        "triglicéridos"
+      ]
+    },
+    {
+      "id": "desinhibicion",
+      "name": "Desinhibición conductual",
+      "aliases": [
+        "excitación paradójica"
+      ]
+    },
+    {
+      "id": "discontinuacion",
+      "name": "Síntomas de discontinuación",
+      "aliases": [
+        "retirada",
+        "rebote",
+        "suspensión"
+      ]
+    }
+  ],
+  "symptomAssociations": [
+    {
+      "id": "topiramato-somnolencia-treatment",
+      "drugId": "topiramato",
+      "symptomId": "somnolencia",
+      "context": "treatment",
+      "summary": "La ficha recoge somnolencia entre las reacciones notificadas.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-insomnio-treatment",
+      "drugId": "topiramato",
+      "symptomId": "insomnio",
+      "context": "treatment",
+      "summary": "El insomnio figura entre las reacciones adversas de la ficha.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-fatiga-treatment",
+      "drugId": "topiramato",
+      "symptomId": "fatiga",
+      "context": "treatment",
+      "summary": "Se ha notificado fatiga durante el tratamiento.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-irritabilidad-treatment",
+      "drugId": "topiramato",
+      "symptomId": "irritabilidad",
+      "context": "treatment",
+      "summary": "La ficha incluye irritabilidad entre las reacciones registradas.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-temblor-treatment",
+      "drugId": "topiramato",
+      "symptomId": "temblor",
+      "context": "treatment",
+      "summary": "Se incluyen temblor y temblor de acción.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-deterioro-cognitivo-treatment",
+      "drugId": "topiramato",
+      "symptomId": "deterioro-cognitivo",
+      "context": "treatment",
+      "summary": "Se describen trastornos cognitivos y alteraciones de la memoria.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-concentracion-treatment",
+      "drugId": "topiramato",
+      "symptomId": "concentracion",
+      "context": "treatment",
+      "summary": "La ficha describe alteraciones de la atención.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "topiramato-apetito-treatment",
+      "drugId": "topiramato",
+      "symptomId": "apetito",
+      "context": "treatment",
+      "summary": "Se documentan disminución del apetito y anorexia.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-topiramato"
+      ]
+    },
+    {
+      "id": "olanzapina-somnolencia-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "somnolencia",
+      "context": "treatment",
+      "summary": "Se ha notificado somnolencia durante el tratamiento.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-fatiga-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "fatiga",
+      "context": "treatment",
+      "summary": "La ficha incluye cansancio y astenia.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-acatisia-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "acatisia",
+      "context": "treatment",
+      "summary": "Se ha notificado acatisia en el perfil de reacciones adversas.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-aumento-peso-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "aumento-peso",
+      "context": "treatment",
+      "summary": "La ficha recoge aumento de peso.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-apetito-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "apetito",
+      "context": "treatment",
+      "summary": "Se incluye aumento del apetito.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-hipotension-ortostatica-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "hipotension-ortostatica",
+      "context": "treatment",
+      "summary": "Se ha notificado hipotensión ortostática.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-extrapiramidales-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "extrapiramidales",
+      "context": "treatment",
+      "summary": "La ficha incluye parkinsonismo y discinesia.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "olanzapina-metabolicas-treatment",
+      "drugId": "olanzapina",
+      "symptomId": "metabolicas",
+      "context": "treatment",
+      "summary": "Se han notificado elevaciones de glucosa, colesterol y triglicéridos.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-olanzapina"
+      ]
+    },
+    {
+      "id": "escitalopram-ansiedad-treatment",
+      "drugId": "escitalopram",
+      "symptomId": "ansiedad",
+      "context": "treatment",
+      "summary": "La ficha incluye ansiedad e inquietud.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-escitalopram"
+      ]
+    },
+    {
+      "id": "escitalopram-disfuncion-sexual-treatment",
+      "drugId": "escitalopram",
+      "symptomId": "disfuncion-sexual",
+      "context": "treatment",
+      "summary": "Se han descrito disminución de la libido y anorgasmia, entre otras manifestaciones.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-escitalopram"
+      ]
+    },
+    {
+      "id": "aripiprazol-acatisia-treatment",
+      "drugId": "aripiprazol",
+      "symptomId": "acatisia",
+      "context": "treatment",
+      "summary": "La ficha describe acatisia en ensayos clínicos.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-aripiprazol"
+      ]
+    },
+    {
+      "id": "zolpidem-somnolencia-treatment",
+      "drugId": "zolpidem",
+      "symptomId": "somnolencia",
+      "context": "treatment",
+      "summary": "La ficha recoge somnolencia diurna, especialmente al comienzo del tratamiento.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-fatiga-treatment",
+      "drugId": "zolpidem",
+      "symptomId": "fatiga",
+      "context": "treatment",
+      "summary": "Se ha notificado fatiga, particularmente al inicio.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-embotamiento-emocional-treatment",
+      "drugId": "zolpidem",
+      "symptomId": "embotamiento-emocional",
+      "context": "treatment",
+      "summary": "La ficha describe emociones adormecidas, sobre todo al comenzar el tratamiento.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-agitacion-treatment",
+      "drugId": "zolpidem",
+      "symptomId": "agitacion",
+      "context": "treatment",
+      "summary": "La agitación figura entre las reacciones psiquiátricas notificadas.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-deterioro-cognitivo-treatment",
+      "drugId": "zolpidem",
+      "symptomId": "deterioro-cognitivo",
+      "context": "treatment",
+      "summary": "La ficha describe disminución de la lucidez y casos de amnesia anterógrada.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-insomnio-discontinuation",
+      "drugId": "zolpidem",
+      "symptomId": "insomnio",
+      "context": "discontinuation",
+      "summary": "Se ha descrito reaparición transitoria del insomnio tras el cese, con mayor intensidad.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 · Insomnio de rebote",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-ansiedad-withdrawal",
+      "drugId": "zolpidem",
+      "symptomId": "ansiedad",
+      "context": "withdrawal",
+      "summary": "La ficha advierte sobre ansiedad intensa tras la interrupción brusca cuando existe dependencia física.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 · Dependencia",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-irritabilidad-withdrawal",
+      "drugId": "zolpidem",
+      "symptomId": "irritabilidad",
+      "context": "withdrawal",
+      "summary": "La irritabilidad figura entre los síntomas descritos tras la interrupción brusca en presencia de dependencia física.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 · Dependencia",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "zolpidem-somnolencia-intoxication",
+      "drugId": "zolpidem",
+      "symptomId": "somnolencia",
+      "context": "intoxication",
+      "summary": "La ficha cita somnolencia en sobredosis y alteraciones más graves del nivel de consciencia en otros casos.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.9 · Sobredosis",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-zolpidem"
+      ]
+    },
+    {
+      "id": "venlafaxina-discontinuacion-discontinuation",
+      "drugId": "venlafaxina",
+      "symptomId": "discontinuacion",
+      "context": "discontinuation",
+      "summary": "La ficha recoge mareos, cambios sensitivos, alteraciones del sueño y otros síntomas tras la interrupción.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.8 · Síntomas de retirada",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-venlafaxina"
+      ]
+    },
+    {
+      "id": "venlafaxina-insomnio-discontinuation",
+      "drugId": "venlafaxina",
+      "symptomId": "insomnio",
+      "context": "discontinuation",
+      "summary": "El insomnio está entre las alteraciones del sueño descritas al interrumpir el tratamiento.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.8 · Síntomas de retirada",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-venlafaxina"
+      ]
+    },
+    {
+      "id": "venlafaxina-ansiedad-discontinuation",
+      "drugId": "venlafaxina",
+      "symptomId": "ansiedad",
+      "context": "discontinuation",
+      "summary": "Se ha notificado ansiedad asociada a la interrupción.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.8 · Síntomas de retirada",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-venlafaxina"
+      ]
+    },
+    {
+      "id": "venlafaxina-agitacion-discontinuation",
+      "drugId": "venlafaxina",
+      "symptomId": "agitacion",
+      "context": "discontinuation",
+      "summary": "Se ha notificado agitación asociada a la interrupción.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.8 · Síntomas de retirada",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-venlafaxina"
+      ]
+    },
+    {
+      "id": "venlafaxina-temblor-discontinuation",
+      "drugId": "venlafaxina",
+      "symptomId": "temblor",
+      "context": "discontinuation",
+      "summary": "Se ha descrito temblor entre los síntomas de retirada.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.8 · Síntomas de retirada",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-venlafaxina"
+      ]
+    },
+    {
+      "id": "diazepam-desinhibicion-treatment",
+      "drugId": "diazepam",
+      "symptomId": "desinhibicion",
+      "context": "treatment",
+      "summary": "La ficha de diazepam rectal describe desinhibición como una posible reacción paradójica.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-diazepam"
+      ]
+    },
+    {
+      "id": "diazepam-agitacion-treatment",
+      "drugId": "diazepam",
+      "symptomId": "agitacion",
+      "context": "treatment",
+      "summary": "La ficha de diazepam rectal recoge agitación como posible reacción paradójica.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "cima-diazepam"
+      ]
+    },
+    {
+      "id": "quetiapina-temblor-treatment",
+      "drugId": "quetiapina",
+      "symptomId": "temblor",
+      "context": "treatment",
+      "summary": "El ISP incluye el temblor entre las posibles manifestaciones del síndrome serotoninérgico durante el uso conjunto con medicamentos serotoninérgicos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto profesional · Síndrome serotoninérgico",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ]
+    },
+    {
+      "id": "quetiapina-agitacion-treatment",
+      "drugId": "quetiapina",
+      "symptomId": "agitacion",
+      "context": "treatment",
+      "summary": "El folleto al paciente menciona agitación entre las manifestaciones a vigilar en el contexto de uso conjunto con antidepresivos serotoninérgicos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Folleto al paciente · Síndrome serotoninérgico",
+      "reviewedOn": "2026-12-10",
+      "referenceIds": [
+        "isp-res-e2112-2026"
+      ]
+    }
+  ]
+}

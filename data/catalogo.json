@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "families": [
+    {
+      "id": "antidepresivos",
+      "name": "Antidepresivos",
+      "color": "mint"
+    },
+    {
+      "id": "antipsicoticos",
+      "name": "Antipsicóticos",
+      "color": "violet"
+    },
+    {
+      "id": "antiepilepticos",
+      "name": "Antiepilépticos",
+      "color": "blue"
+    },
+    {
+      "id": "benzodiazepinas",
+      "name": "Benzodiazepinas",
+      "color": "amber"
+    },
+    {
+      "id": "hipnoticos",
+      "name": "Hipnóticos Z",
+      "color": "pink"
+    },
+    {
+      "id": "litio",
+      "name": "Litio",
+      "color": "lime"
+    },
+    {
+      "id": "anticolinergicos",
+      "name": "Anticolinérgicos",
+      "color": "orange"
+    },
+    {
+      "id": "adicciones",
+      "name": "Tratamiento de adicciones",
+      "color": "cyan"
+    }
+  ],
+  "drugs": [
+    {
+      "id": "fluoxetina",
+      "name": "Fluoxetina",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "sertralina",
+      "name": "Sertralina",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "paroxetina",
+      "name": "Paroxetina",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "venlafaxina",
+      "name": "Venlafaxina",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "escitalopram",
+      "name": "Escitalopram",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "mirtazapina",
+      "name": "Mirtazapina",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "trazodona",
+      "name": "Trazodona",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "citalopram",
+      "name": "Citalopram",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "bupropion",
+      "name": "Bupropión",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "clomipramina",
+      "name": "Clomipramina",
+      "familyId": "antidepresivos"
+    },
+    {
+      "id": "risperidona",
+      "name": "Risperidona",
+      "familyId": "antipsicoticos"
+    },
+    {
+      "id": "aripiprazol",
+      "name": "Aripiprazol",
+      "familyId": "antipsicoticos"
+    },
+    {
+      "id": "quetiapina",
+      "name": "Quetiapina",
+      "familyId": "antipsicoticos"
+    },
+    {
+      "id": "olanzapina",
+      "name": "Olanzapina",
+      "familyId": "antipsicoticos"
+    },
+    {
+      "id": "haloperidol",
+      "name": "Haloperidol",
+      "familyId": "antipsicoticos"
+    },
+    {
+      "id": "lamotrigina",
+      "name": "Lamotrigina",
+      "familyId": "antiepilepticos"
+    },
+    {
+      "id": "acido-valproico",
+      "name": "Ácido valproico",
+      "familyId": "antiepilepticos"
+    },
+    {
+      "id": "carbamazepina",
+      "name": "Carbamazepina",
+      "familyId": "antiepilepticos"
+    },
+    {
+      "id": "topiramato",
+      "name": "Topiramato",
+      "familyId": "antiepilepticos"
+    },
+    {
+      "id": "clonazepam",
+      "name": "Clonazepam",
+      "familyId": "benzodiazepinas"
+    },
+    {
+      "id": "lorazepam",
+      "name": "Lorazepam",
+      "familyId": "benzodiazepinas"
+    },
+    {
+      "id": "diazepam",
+      "name": "Diazepam",
+      "familyId": "benzodiazepinas"
+    },
+    {
+      "id": "eszopiclona",
+      "name": "Eszopiclona",
+      "familyId": "hipnoticos"
+    },
+    {
+      "id": "zolpidem",
+      "name": "Zolpidem",
+      "familyId": "hipnoticos"
+    },
+    {
+      "id": "zopiclona",
+      "name": "Zopiclona",
+      "familyId": "hipnoticos"
+    },
+    {
+      "id": "carbonato-de-litio",
+      "name": "Carbonato de litio",
+      "familyId": "litio"
+    },
+    {
+      "id": "trihexifenidilo",
+      "name": "Trihexifenidilo",
+      "familyId": "anticolinergicos"
+    },
+    {
+      "id": "disulfiram",
+      "name": "Disulfiram",
+      "familyId": "adicciones"
+    }
+  ],
+  "references": [
+    {
+      "id": "atc-index",
+      "title": "Índice ATC/DDD · Centro Colaborador de la OMS",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N",
+      "jurisdiction": "Internacional"
+    }
+  ],
+  "classification": {
+    "status": "editorial",
+    "referenceIds": [
+      "atc-index"
+    ]
+  }
+}
