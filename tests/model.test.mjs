@@ -56,19 +56,27 @@ test('el inventario no implica evidencia clínica ni evaluación de interaccione
 
 
 
-test('las 28 fichas tienen ATC verificado y conservan la jurisdicción regulatoria', () => {
-  assert.equal(model.profiles.size, 28);
+test('las 30 fichas tienen ATC verificado y conservan la jurisdicción regulatoria', () => {
+  assert.equal(model.profiles.size, 30);
   for (const profile of model.profiles.values()) {
     assert.equal(profile.status, 'Pendiente de revisión profesional');
     assert.match(profile.fields.get('atc')[0].summary, /^[A-Z][0-9]{2}[A-Z]{2}[0-9]{2}$/);
   }
   const chilean = clinical.indications.filter(entry => entry.jurisdiction === 'CL');
-  assert.equal(chilean.length, 26);
+  assert.equal(chilean.length, 28);
   for (const entry of chilean) {
     assert.equal(model.references.get(entry.referenceIds[0]).publisher, 'Instituto de Salud Pública de Chile');
   }
   assert.equal(model.profiles.get('trihexifenidilo').fields.get('authorized')[0].jurisdiction, 'ES');
   assert.equal(model.profiles.get('lorazepam').fields.has('authorized'), false);
+  for (const id of ['metilfenidato', 'alprazolam']) {
+    const fields = model.profiles.get(id).fields;
+    assert.equal(fields.get('authorized')[0].jurisdiction, 'CL');
+    for (const field of ['mechanism', 'frequent', 'serious', 'contraindications', 'monitoring', 'dependence', 'substance-use']) {
+      assert.ok(fields.has(field), id + ': ' + field);
+    }
+    assert.equal(fields.has('off-label'), false);
+  }
 });
 
 test('rechaza afirmaciones huérfanas, fechas inválidas, autorizaciones en otra jurisdicción y validación sin revisor', () => {

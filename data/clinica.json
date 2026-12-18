@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "profiles": [
     {
       "drugId": "risperidona",
@@ -140,6 +140,16 @@
       "drugId": "diazepam",
       "status": "Pendiente de revisión profesional",
       "reviewedOn": "2026-12-10"
+    },
+    {
+      "drugId": "metilfenidato",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-18"
+    },
+    {
+      "drugId": "alprazolam",
+      "status": "Pendiente de revisión profesional",
+      "reviewedOn": "2026-12-18"
     }
   ],
   "mechanisms": [
@@ -246,6 +256,32 @@
       "jurisdiction": "ES",
       "reviewedOn": "2026-12-10",
       "status": "Documentado"
+    },
+    {
+      "id": "metilfenidato-mechanism-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "mechanism",
+      "summary": "Se propone que inhibe la recaptación presináptica de noradrenalina y dopamina. El mecanismo que explica sus efectos clínicos no está plenamente establecido.",
+      "jurisdiction": "CL",
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "alprazolam-mechanism-aemps-alprazolam-61810",
+      "drugId": "alprazolam",
+      "field": "mechanism",
+      "summary": "Como benzodiazepina, potencia la señal inhibitoria mediada por receptores GABA.",
+      "jurisdiction": "ES",
+      "sourceSection": "5.1 · Propiedades farmacodinámicas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "aemps-alprazolam-61810"
+      ]
     }
   ],
   "indications": [
@@ -599,6 +635,32 @@
       "referenceIds": [
         "aemps-artane"
       ]
+    },
+    {
+      "id": "metilfenidato-authorized-isp-ritalin-1102",
+      "drugId": "metilfenidato",
+      "field": "authorized",
+      "summary": "El registro chileno de Ritalin comprimidos 10 mg consigna TDAH dentro de un programa integral con medidas psicológicas, educativas y sociales, y tratamiento de la narcolepsia.",
+      "jurisdiction": "CL",
+      "sourceSection": "Registro sanitario · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-ritalin-1102"
+      ]
+    },
+    {
+      "id": "alprazolam-authorized-isp-adax-5511",
+      "drugId": "alprazolam",
+      "field": "authorized",
+      "summary": "El registro chileno vigente de Adax comprimidos 0,5 mg describe el producto como ansiolítico benzodiazepínico. La ficha pública consultada no detalla diagnósticos específicos.",
+      "jurisdiction": "CL",
+      "sourceSection": "Registro sanitario · Indicación",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-adax-5511"
+      ]
     }
   ],
   "adverseEffects": [
@@ -639,6 +701,58 @@
       "reviewedOn": "2026-12-10",
       "referenceIds": [
         "isp-res-e2112-2026"
+      ]
+    },
+    {
+      "id": "metilfenidato-frequent-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "frequent",
+      "summary": "El folleto incluye disminución del apetito, insomnio, nerviosismo y cefalea entre las reacciones notificadas con mayor frecuencia.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "metilfenidato-serious-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "serious",
+      "summary": "El folleto recoge notificaciones de muerte súbita con estimulantes del SNC y de vasculitis cerebral durante la exposición a metilfenidato. Los antecedentes cardiovasculares modifican la evaluación del riesgo.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 · Advertencias cardiovasculares y cerebrovasculares",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "alprazolam-frequent-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "frequent",
+      "summary": "El folleto recoge sedación, somnolencia, mareo, ataxia y alteraciones de la memoria entre las reacciones notificadas.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "alprazolam-serious-aemps-alprazolam-61810",
+      "drugId": "alprazolam",
+      "field": "serious",
+      "summary": "La combinación con opioides puede causar depresión respiratoria, coma y muerte por efecto depresor aditivo sobre el sistema nervioso central.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 y 4.5 · Uso concomitante con opioides",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "aemps-alprazolam-61810"
       ]
     }
   ],
@@ -1162,6 +1276,266 @@
       "jurisdiction": "ES",
       "reviewedOn": "2026-12-10",
       "status": "Documentado"
+    },
+    {
+      "id": "metilfenidato-names-atc-n06ba04",
+      "drugId": "metilfenidato",
+      "field": "names",
+      "summary": "Metilfenidato. Denominación en inglés registrada en el índice ATC: methylphenidate.",
+      "jurisdiction": "INT",
+      "sourceSection": "Entrada N06BA04",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "atc-n06ba04"
+      ]
+    },
+    {
+      "id": "metilfenidato-atc-atc-n06ba04",
+      "drugId": "metilfenidato",
+      "field": "atc",
+      "summary": "N06BA04",
+      "jurisdiction": "INT",
+      "sourceSection": "Entrada N06BA04",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "atc-n06ba04"
+      ]
+    },
+    {
+      "id": "metilfenidato-subfamily-atc-n06ba04",
+      "drugId": "metilfenidato",
+      "field": "subfamily",
+      "summary": "Psicoestimulante simpaticomimético de acción central.",
+      "jurisdiction": "INT",
+      "sourceSection": "Grupo N06BA",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "atc-n06ba04"
+      ]
+    },
+    {
+      "id": "metilfenidato-contraindications-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "contraindications",
+      "summary": "El folleto de esta formulación incluye hipersensibilidad, glaucoma, hipertiroidismo, determinados trastornos cardiovasculares graves y uso concomitante con IMAO. Consultar la lista completa del producto.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.3 · Contraindicaciones",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "metilfenidato-precautions-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "precautions",
+      "summary": "Requiere atención a síntomas cardiovasculares y psiquiátricos, antecedentes personales y familiares, y cambios en el crecimiento durante el tratamiento pediátrico.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 · Advertencias y precauciones",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "metilfenidato-monitoring-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "monitoring",
+      "summary": "El folleto indica evaluar presión arterial y frecuencia cardíaca al inicio y durante el tratamiento, vigilar síntomas psiquiátricos y registrar peso, apetito y talla en población pediátrica.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.2 y 4.4 · Evaluación y seguimiento",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "metilfenidato-dependence-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "dependence",
+      "summary": "El folleto advierte que el abuso crónico puede causar tolerancia y dependencia psicológica. El seguimiento debe considerar señales de mal uso o desvío.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 · Abuso, mal uso y dependencia",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "metilfenidato-substance-use-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "substance-use",
+      "summary": "El alcohol puede agravar efectos adversos del sistema nervioso central. El folleto también señala precaución por riesgo de mal uso en personas con antecedentes de consumo problemático.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 y 4.5 · Abuso e interacción con alcohol",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
+    },
+    {
+      "id": "alprazolam-names-atc-n05ba12",
+      "drugId": "alprazolam",
+      "field": "names",
+      "summary": "Alprazolam. La denominación en inglés es alprazolam.",
+      "jurisdiction": "INT",
+      "sourceSection": "Entrada N05BA12",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "atc-n05ba12"
+      ]
+    },
+    {
+      "id": "alprazolam-atc-atc-n05ba12",
+      "drugId": "alprazolam",
+      "field": "atc",
+      "summary": "N05BA12",
+      "jurisdiction": "INT",
+      "sourceSection": "Entrada N05BA12",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "atc-n05ba12"
+      ]
+    },
+    {
+      "id": "alprazolam-subfamily-atc-n05ba12",
+      "drugId": "alprazolam",
+      "field": "subfamily",
+      "summary": "Derivado de las benzodiazepinas.",
+      "jurisdiction": "INT",
+      "sourceSection": "Grupo N05BA",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "atc-n05ba12"
+      ]
+    },
+    {
+      "id": "alprazolam-sedation-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "sedation",
+      "summary": "El folleto recoge sedación y somnolencia durante el tratamiento.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.8 · Reacciones adversas",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "alprazolam-contraindications-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "contraindications",
+      "summary": "El folleto del ISP citado contraindica el producto en caso de hipersensibilidad al alprazolam, a otras benzodiazepinas o a componentes de la formulación.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.3 · Contraindicaciones",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "alprazolam-contraindications-aemps-alprazolam-61810",
+      "drugId": "alprazolam",
+      "field": "contraindications",
+      "summary": "La ficha española añade miastenia gravis, insuficiencia respiratoria grave, apnea del sueño e insuficiencia hepática grave.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.3 · Contraindicaciones",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "aemps-alprazolam-61810"
+      ]
+    },
+    {
+      "id": "alprazolam-precautions-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "precautions",
+      "summary": "El folleto advierte sobre el riesgo de dependencia y pide precaución en insuficiencia renal o hepática y en personas con antecedentes de consumo problemático.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 · Advertencias y precauciones",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "alprazolam-monitoring-aemps-alprazolam-61810",
+      "drugId": "alprazolam",
+      "field": "monitoring",
+      "summary": "Cuando existe exposición concomitante a opioides, la ficha indica seguimiento estrecho de sedación y signos de depresión respiratoria.",
+      "jurisdiction": "ES",
+      "sourceSection": "4.4 · Seguimiento en uso concomitante con opioides",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "aemps-alprazolam-61810"
+      ]
+    },
+    {
+      "id": "alprazolam-dependence-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "dependence",
+      "summary": "Puede producir dependencia física y psicológica. El riesgo aumenta con la exposición prolongada y es mayor si hay antecedentes de consumo problemático de alcohol u otras drogas.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 · Dependencia",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "alprazolam-discontinuation-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "discontinuation",
+      "summary": "La interrupción brusca o una reducción rápida pueden provocar abstinencia, con insomnio y temblor. Se han notificado convulsiones. El folleto contempla retirada gradual bajo supervisión clínica.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.2 y 4.4 · Interrupción y abstinencia",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "alprazolam-substance-use-isp-zotran-22533",
+      "drugId": "alprazolam",
+      "field": "substance-use",
+      "summary": "El alcohol y otros depresores del sistema nervioso central pueden sumar su efecto depresor al del alprazolam.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.5 · Interacción con alcohol",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-zotran-22533"
+      ]
+    },
+    {
+      "id": "metilfenidato-discontinuation-isp-medikinet-27547",
+      "drugId": "metilfenidato",
+      "field": "discontinuation",
+      "summary": "El folleto señala que al retirar el tratamiento puede reaparecer la hiperactividad o hacerse evidente una depresión. Describe un riesgo de depresión grave en el contexto de retirada tras uso abusivo.",
+      "jurisdiction": "CL",
+      "sourceSection": "4.4 · Retirada",
+      "status": "Documentado",
+      "reviewedOn": "2026-12-18",
+      "referenceIds": [
+        "isp-medikinet-27547"
+      ]
     }
   ],
   "drugInteractions": [
@@ -2796,6 +3170,74 @@
       "kind": "regulatory-label",
       "accessedOn": "2026-12-10",
       "product": "Zyprexa Velotab, olanzapina en comprimidos bucodispersables"
+    },
+    {
+      "id": "isp-ritalin-1102",
+      "title": "ISP · Registro F-1102/23",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-1102%2F23",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-18",
+      "product": "Ritalin comprimidos 10 mg"
+    },
+    {
+      "id": "isp-medikinet-27547",
+      "title": "ISP · Folleto profesional F-27547/23",
+      "url": "https://ispch.cl/wp-content/uploads/2023/07/F-27547.pdf",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "professional-leaflet",
+      "accessedOn": "2026-12-18",
+      "product": "Medikinet cápsulas con gránulos de liberación repetida 10 mg"
+    },
+    {
+      "id": "isp-adax-5511",
+      "title": "ISP · Registro F-5511/25",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-5511%2F25",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-18",
+      "product": "Adax comprimidos 0,5 mg"
+    },
+    {
+      "id": "isp-zotran-22533",
+      "title": "ISP · Folleto profesional F-22533/16",
+      "url": "https://www.ispch.cl/sites/default/files/zotran_comprimidos_05mg.pdf",
+      "jurisdiction": "CL",
+      "publisher": "Instituto de Salud Pública de Chile",
+      "kind": "professional-leaflet",
+      "accessedOn": "2026-12-18",
+      "product": "Zotran comprimidos de desintegración bucal 0,5 mg"
+    },
+    {
+      "id": "aemps-alprazolam-61810",
+      "title": "AEMPS · Ficha técnica de Alprazolam Viatris",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/61810/FT_61810.html",
+      "jurisdiction": "ES",
+      "publisher": "Agencia Española de Medicamentos y Productos Sanitarios",
+      "kind": "regulatory-label",
+      "accessedOn": "2026-12-18",
+      "product": "Alprazolam Viatris comprimidos 0,5 mg"
+    },
+    {
+      "id": "atc-n06ba04",
+      "title": "Índice ATC/DDD · Metilfenidato",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA04",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "atc-n05ba12",
+      "title": "Índice ATC/DDD · Alprazolam",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA12&showdescription=no",
+      "jurisdiction": "INT",
+      "publisher": "Centro Colaborador de la OMS para Metodología de Estadísticas de Medicamentos",
+      "kind": "classification",
+      "accessedOn": "2026-12-18"
     }
   ],
   "symptoms": [
