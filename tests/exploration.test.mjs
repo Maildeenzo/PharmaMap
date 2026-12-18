@@ -9,11 +9,11 @@ const [catalog, arsenal, clinical] = await Promise.all(['catalogo', 'arsenal', '
 ));
 const model = buildModel(catalog, arsenal, clinical);
 
-test('la matriz cubre los 378 pares sin duplicados y mantiene los faltantes como no evaluados', () => {
+test('la matriz cubre los 435 pares sin duplicados y mantiene los faltantes como no evaluados', () => {
   const pairs = interactionPairs(model.drugs.keys(), model.drugInteractions);
-  assert.equal(pairs.length, 378);
+  assert.equal(pairs.length, 435);
   assert.equal(new Set(pairs.map(pair => pair.key)).size, pairs.length);
-  assert.equal(pairs.filter(pair => pair.level === 'not-evaluated').length, 358);
+  assert.equal(pairs.filter(pair => pair.level === 'not-evaluated').length, 415);
   assert.equal(graphInteractionPairs(pairs).length, 20);
   assert.ok(pairs.filter(pair => !pair.record).every(pair => pair.level === 'not-evaluated'));
 });

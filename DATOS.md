@@ -43,7 +43,7 @@ Referencias de acceso y uso: [consulta pública del ISP](https://registrosanitar
 
 ## Interacciones y síntomas en la versión 3
 
-Se registran 20 pares con documentación, sobre 378 pares posibles, y 37 asociaciones para 19 manifestaciones. Las fuentes preferentes son resoluciones, notas y folletos del ISP. CIMA y DailyMed se identifican según su jurisdicción. Cada registro lleva fecha de revisión documental, fuente y sección.
+Se registran 20 pares con documentación, sobre 435 pares posibles, y 37 asociaciones para 19 manifestaciones. Las fuentes preferentes son resoluciones, notas y folletos del ISP. CIMA y DailyMed se identifican según su jurisdicción. Cada registro lleva fecha de revisión documental, fuente y sección.
 
 - Cada entrada de interacciones guarda dos identificadores de medicamentos y su relevancia, base de clasificación, efecto clínico, mecanismo y monitorización cuando constan, tipo de evidencia y referencias. El índice es simétrico y rechaza duplicados.
 - Una contraindicación requiere redacción explícita de la fuente. Los niveles mayor, moderado y menor son clasificaciones editoriales. Se documenta el motivo para distinguir, por ejemplo, un desenlace grave de un cambio de exposición que requiere revisión clínica. La relevancia no constituye una estimación de probabilidad. Si el documento ofrece una advertencia de clase o un efecto esperado por extrapolación, el registro lo indica.

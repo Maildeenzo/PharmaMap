@@ -148,13 +148,13 @@ async function start() {
     const visibleFamily = state.filter || (compact ? state.expanded : '');
     const shown = familyList.filter(family => !visibleFamily || family.id === visibleFamily);
     const root = compact ? point(240, 55) : state.expanded ? point(144, 61) : point(360, 275);
-    node(root, 'COSAM 2024', 'neutral', null, 'root');
+    node(root, 'COSAM ' + model.arsenal.year, 'neutral', null, 'root');
     shown.forEach((family, index) => {
       const active = state.expanded === family.id;
       const angle = (-90 + index * 360 / shown.length) * Math.PI / 180;
       const location = compact
-        ? active ? point(240, 125) : point(index % 2 ? 354 : 126, 157 + Math.floor(index / 2) * 97)
-        : state.expanded ? point(144, 125 + index * 53)
+        ? active ? point(240, 125) : point(index % 2 ? 354 : 126, 157 + Math.floor(index / 2) * 82)
+        : state.expanded ? point(144, 125 + index * 48)
           : point(360 + 242 * Math.cos(angle), 275 + 183 * Math.sin(angle));
       const id = 'family-' + family.id;
       edge(root, location, family.color, active);
@@ -212,7 +212,7 @@ async function start() {
     const tag = make('p', family.name, 'family-tag');
     tag.dataset.color = family.color;
     panel.append(heading, tag, make('p', 'Agrupación editorial para la navegación.', 'muted'),
-      make('h3', 'Presentaciones COSAM 2024'),
+      make('h3', 'Presentaciones COSAM ' + model.arsenal.year),
       make('p', 'Concentración por comprimido y cantidad por caja.', 'muted'));
     const list = make('ul', '', 'forms');
     for (const form of model.groups.get(drug.id)) {
@@ -232,7 +232,7 @@ async function start() {
       date.dateTime = profile.reviewedOn;
       const meta = make('p', 'Revisión documental · ', 'muted');
       meta.append(date);
-      panel.append(meta, make('p', 'Las indicaciones corresponden al producto citado. El inventario COSAM 2024 no identifica el registro sanitario de sus presentaciones.', 'clinical-note'));
+      panel.append(meta, make('p', 'Las indicaciones corresponden al producto citado. El inventario COSAM no identifica el registro sanitario de sus presentaciones.', 'clinical-note'));
     }
 
     const verified = make('dl', '', 'clinical-fields');

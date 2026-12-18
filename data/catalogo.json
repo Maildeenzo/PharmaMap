@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "families": [
     {
       "id": "antidepresivos",
@@ -40,6 +40,11 @@
       "id": "adicciones",
       "name": "Tratamiento de adicciones",
       "color": "cyan"
+    },
+    {
+      "id": "psicoestimulantes",
+      "name": "Psicoestimulantes",
+      "color": "blue"
     }
   ],
   "drugs": [
@@ -182,6 +187,16 @@
       "id": "disulfiram",
       "name": "Disulfiram",
       "familyId": "adicciones"
+    },
+    {
+      "id": "alprazolam",
+      "name": "Alprazolam",
+      "familyId": "benzodiazepinas"
+    },
+    {
+      "id": "metilfenidato",
+      "name": "Metilfenidato",
+      "familyId": "psicoestimulantes"
     }
   ],
   "references": [

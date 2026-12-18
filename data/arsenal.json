@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "year": 2024,
+  "version": 2,
+  "year": 2026,
   "jurisdiction": "CL",
-  "source": "Inventario COSAM 2024 facilitado para PharmaMap",
+  "source": "Planilla TENS · Arsenal Farmacológico 2026",
   "presentations": [
     {
       "id": "fluoxetina-20-20",
@@ -231,6 +231,24 @@
       "drugId": "disulfiram",
       "strengthMg": 500,
       "tabletsPerBox": 10
+    },
+    {
+      "id": "lamotrigina-50-30",
+      "drugId": "lamotrigina",
+      "strengthMg": 50,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "metilfenidato-10-30",
+      "drugId": "metilfenidato",
+      "strengthMg": 10,
+      "tabletsPerBox": 30
+    },
+    {
+      "id": "alprazolam-0.5-30",
+      "drugId": "alprazolam",
+      "strengthMg": 0.5,
+      "tabletsPerBox": 30
     }
   ]
 }

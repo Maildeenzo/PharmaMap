@@ -8,20 +8,20 @@ const [catalog, arsenal, clinical] = await Promise.all(['catalogo', 'arsenal', '
 ));
 const model = buildModel(catalog, arsenal, clinical);
 
-test('cada principio activo tiene las presentaciones del inventario original', () => {
+test('cada principio activo tiene las presentaciones del inventario 2026', () => {
   const expected = {
     risperidona: '1/30 3/30', aripiprazol: '10/30 15/30', fluoxetina: '20/20',
     sertralina: '50/10 100/30', quetiapina: '25/30 100/30 200/24', eszopiclona: '3/30',
-    paroxetina: '20/10', olanzapina: '5/30 10/30', lamotrigina: '100/10', venlafaxina: '75/10 150/30',
+    paroxetina: '20/10', olanzapina: '5/30 10/30', lamotrigina: '100/10 50/30', venlafaxina: '75/10 150/30',
     escitalopram: '10/10 20/30', 'acido-valproico': '250/10 500/10', carbamazepina: '200/10',
     mirtazapina: '30/30', clonazepam: '0.5/30 2/30', trazodona: '100/28', zolpidem: '10/30',
     topiramato: '100/30', haloperidol: '1/40', lorazepam: '2/30', 'carbonato-de-litio': '300/50',
     citalopram: '20/30', disulfiram: '500/10', trihexifenidilo: '2/10', bupropion: '150/10',
-    zopiclona: '7.5/30', clomipramina: '25/20', diazepam: '10/20'
+    zopiclona: '7.5/30', clomipramina: '25/20', diazepam: '10/20', alprazolam: '0.5/30', metilfenidato: '10/30'
   };
-  assert.equal(model.drugs.size, 28);
-  assert.equal(arsenal.presentations.length, 38);
-  assert.equal(arsenal.year, 2024);
+  assert.equal(model.drugs.size, 30);
+  assert.equal(arsenal.presentations.length, 41);
+  assert.equal(arsenal.year, 2026);
   for (const [id, forms] of Object.entries(expected)) {
     assert.equal(model.groups.get(id).map(f => f.strengthMg + '/' + f.tabletsPerBox).join(' '), forms, id);
   }

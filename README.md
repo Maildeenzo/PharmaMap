@@ -1,6 +1,6 @@
 # PharmaMap
 
-Fase 5 del atlas farmacológico educativo para equipos de salud mental y adicciones. Incluye 28 principios activos, 38 presentaciones únicas y ocho agrupaciones editoriales para explorar el inventario COSAM 2024 de Chile.
+Fase 5 del atlas farmacológico educativo para equipos de salud mental y adicciones. Incluye 30 principios activos, 41 presentaciones únicas y nueve agrupaciones editoriales para explorar el inventario COSAM 2026 de Chile.
 
 ## Ejecutar
 
