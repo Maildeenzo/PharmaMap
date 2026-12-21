@@ -48,7 +48,7 @@ async function openView(page, view) {
 
 async function populate(page, view) {
   if (view === 'expectativas') {
-    await page.getByText('Ver resultados y límites de la evidencia', { exact: true }).click();
+    await page.locator('[data-expectations-drug=sertralina] summary').click();
     await page.getByRole('table', { name: /PANDA/ }).waitFor();
   }
   if (view === 'inventario') await page.getByRole('button', { name: /escitalopram/i }).click();
@@ -80,6 +80,17 @@ try {
       await populate(page, view);
       await bound(page, label);
       await scan(page, label);
+      if (view === 'expectativas') {
+        for (const drug of ['fluoxetina', 'escitalopram']) {
+          await page.locator('[data-expectations-link=' + drug + ']').click();
+          const panel = page.locator('[data-expectations-drug=' + drug + ']');
+          await panel.getByText('Pendiente de revisión profesional', { exact: false }).waitFor();
+          await panel.locator('summary').click();
+          await panel.getByRole('table').waitFor();
+          await bound(page, label + '/' + drug);
+          await scan(page, label + '/' + drug);
+        }
+      }
       if (view === 'interacciones') {
         await page.locator('#interaction-graph-tab').click();
         await page.locator('.pair-edge').waitFor({ state: 'attached' });

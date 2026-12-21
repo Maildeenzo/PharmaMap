@@ -220,9 +220,9 @@ async function start() {
       row.append(make('strong', formatStrength(form.strengthMg)), make('span', form.tabletsPerBox + ' comp. por caja'));
       list.append(row);
     }
-    if (drug.id === 'sertralina') {
+    if (['sertralina', 'fluoxetina', 'escitalopram'].includes(drug.id)) {
       const expectationsLink = make('a', '¿Qué puedo esperar del tratamiento?');
-      expectationsLink.href = '#expectativas';
+      expectationsLink.href = '#expectativas/' + drug.id;
       panel.append(expectationsLink);
     }
     renderClinical(panel, list, model.profiles.get(drug.id));
@@ -283,7 +283,7 @@ async function start() {
   }
 
   function render() {
-    const [route] = location.hash.split('/');
+    const [route, detailId] = location.hash.split('/');
     const inventoryMode = route === '#inventario';
     const interactionMode = route === '#interacciones';
     const symptomMode = route === '#sintomas';
@@ -292,6 +292,17 @@ async function start() {
     const expectationsMode = route === '#expectativas';
     const explorationMode = interactionMode || symptomMode || substanceMode || comparisonMode || expectationsMode;
     $('#expectations-workspace').hidden = !expectationsMode;
+    if (expectationsMode) {
+      const tabs = [...document.querySelectorAll('[data-expectations-link]')];
+      const selected = tabs.find(tab => tab.dataset.expectationsLink === detailId) ?? tabs[0];
+      for (const tab of tabs) {
+        if (tab === selected) tab.setAttribute('aria-current', 'true');
+        else tab.removeAttribute('aria-current');
+      }
+      for (const panel of document.querySelectorAll('[data-expectations-drug]')) {
+        panel.hidden = panel.dataset.expectationsDrug !== selected.dataset.expectationsLink;
+      }
+    }
     $('#substance-workspace').hidden = !substanceMode;
     $('#comparison-workspace').hidden = !comparisonMode;
     $('#catalog-workspace').hidden = explorationMode;
