@@ -237,3 +237,11 @@ nav a { display: inline-flex; align-items: center; }
   .pair-node-label { fill: CanvasText; stroke: Canvas; }
   [aria-pressed="true"], [aria-expanded="true"] { outline: 2px solid Highlight; }
 }
+
+.expectations { overflow-wrap: anywhere; }
+.expectations-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .75rem; margin: 1rem 0; }
+.expectations article { border: 1px solid var(--line); background: var(--canvas); border-radius: .65rem; padding: .85rem; }
+.expectations h3 { font-size: 1rem; margin-bottom: .45rem; }
+.expectations p + p, .expectations details > * + *, .expectations > details + p { margin-top: .65rem; }
+.expectations a, #detail > a { color: var(--accent); }
+#detail > a { display: block; margin: .75rem 0; }

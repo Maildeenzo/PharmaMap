@@ -220,6 +220,11 @@ async function start() {
       row.append(make('strong', formatStrength(form.strengthMg)), make('span', form.tabletsPerBox + ' comp. por caja'));
       list.append(row);
     }
+    if (drug.id === 'sertralina') {
+      const expectationsLink = make('a', '¿Qué puedo esperar del tratamiento?');
+      expectationsLink.href = '#expectativas';
+      panel.append(expectationsLink);
+    }
     renderClinical(panel, list, model.profiles.get(drug.id));
   }
 
@@ -284,7 +289,9 @@ async function start() {
     const symptomMode = route === '#sintomas';
     const substanceMode = route === '#sustancias';
     const comparisonMode = route === '#comparador';
-    const explorationMode = interactionMode || symptomMode || substanceMode || comparisonMode;
+    const expectationsMode = route === '#expectativas';
+    const explorationMode = interactionMode || symptomMode || substanceMode || comparisonMode || expectationsMode;
+    $('#expectations-workspace').hidden = !expectationsMode;
     $('#substance-workspace').hidden = !substanceMode;
     $('#comparison-workspace').hidden = !comparisonMode;
     $('#catalog-workspace').hidden = explorationMode;
@@ -295,14 +302,16 @@ async function start() {
       '#interacciones': 'Explorador de interacciones',
       '#sintomas': 'Buscador inverso de síntomas',
       '#sustancias': 'Sustancias psicoactivas',
-      '#comparador': 'Comparador de medicamentos'
+      '#comparador': 'Comparador de medicamentos',
+      '#expectativas': '¿Qué puedo esperar del tratamiento?'
     };
     const subtitles = {
       '#inventario': 'Consulta las presentaciones por principio activo y familia.',
       '#interacciones': 'Selecciona medicamentos para consultar las relaciones documentadas entre pares.',
       '#sintomas': 'Consulta los medicamentos asociados a una manifestación en las fuentes revisadas.',
       '#sustancias': 'Explora las relaciones documentadas entre exposiciones y medicamentos del inventario.',
-      '#comparador': 'Contrasta de dos a cuatro medicamentos por campo y fuente.'
+      '#comparador': 'Contrasta de dos a cuatro medicamentos por campo y fuente.',
+      '#expectativas': 'Beneficios frente a placebo, tiempos de revisión y duración del tratamiento.'
     };
     $('#title').textContent = titles[route] || 'Mapa farmacológico';
     $('#subtitle').textContent = subtitles[route] || 'Explora el inventario por familia y consulta la ficha de cada principio activo.';

@@ -12,7 +12,7 @@ const browser = await chromium.launch({
 });
 const origin = 'https://pharmamap.test';
 const base = '/pharmamap/';
-const pages = ['mapa', 'inventario', 'interacciones', 'sintomas', 'sustancias', 'comparador'];
+const pages = ['mapa', 'inventario', 'interacciones', 'sintomas', 'sustancias', 'comparador', 'expectativas'];
 const mime = { '.html': 'text/html', '.css': 'text/css', '.mjs': 'text/javascript', '.json': 'application/json' };
 const errors = [];
 const violations = [];
@@ -47,6 +47,10 @@ async function openView(page, view) {
 }
 
 async function populate(page, view) {
+  if (view === 'expectativas') {
+    await page.getByText('Ver resultados y límites de la evidencia', { exact: true }).click();
+    await page.getByRole('table', { name: /PANDA/ }).waitFor();
+  }
   if (view === 'inventario') await page.getByRole('button', { name: /escitalopram/i }).click();
   if (view === 'interacciones') {
     for (const drug of ['Escitalopram', 'Haloperidol', 'Diazepam']) await page.getByRole('checkbox', { name: drug, exact: true }).check();

@@ -12,7 +12,7 @@
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
 <header class="top"><a class="brand" href="#mapa"><span class="mark" aria-hidden="true">✣</span> PharmaMap</a>
-<nav aria-label="Navegación principal"><a href="#mapa">Mapa</a><a href="#inventario">Inventario</a><a href="#interacciones">Interacciones</a><a href="#sintomas">Síntomas</a><a href="#sustancias">Sustancias</a><a href="#comparador">Comparador</a></nav>
+<nav aria-label="Navegación principal"><a href="#mapa">Mapa</a><a href="#inventario">Inventario</a><a href="#interacciones">Interacciones</a><a href="#sintomas">Síntomas</a><a href="#sustancias">Sustancias</a><a href="#comparador">Comparador</a><a href="#expectativas">¿Qué puedo esperar del tratamiento?</a></nav>
 <button id="theme" type="button">Tema claro</button></header>
 <main id="main" tabindex="-1">
 <div class="intro"><p class="eyebrow">Ps. Enzo Brugueras 2026</p><h1 id="title" tabindex="-1">Mapa farmacológico</h1>
@@ -94,6 +94,58 @@
   <p id="comparison-count" role="status"></p>
   <div id="comparison-table"></div>
 </section>
+
+<section id="expectations-workspace" class="surface explore-content expectations" aria-label="Evidencia sobre sertralina" hidden>
+  <h2>Sertralina en depresión adulta</h2>
+  <p class="clinical-note">Ficha piloto · Pendiente de revisión profesional. Usa estas cifras para conversar con tu equipo tratante antes de cambiar o suspender el tratamiento.</p>
+  <div class="expectations-grid">
+    <article>
+      <h3>¿Cuánto ayuda frente a placebo?</h3>
+      <p>A las 12 semanas, aproximadamente <strong>73 de cada 100</strong> participantes con sertralina y <strong>65 de cada 100</strong> con placebo alcanzaron el umbral de remisión del estudio PANDA. Se observaron unos <strong>8 personas más por cada 100</strong>. El margen de incertidumbre del análisis ajustado incluye la posibilidad de que la diferencia sea nula.</p>
+      <p><a href="https://discovery.ucl.ac.uk/id/eprint/10082721/1/Gemma_PANDA_RCT_2019.pdf#page=9">Ensayo PANDA · Tabla 4</a></p>
+    </article>
+    <article>
+      <h3>¿Cuántas personas seguían igual o peor?</h3>
+      <p>A las 12 semanas, <strong>41 de cada 100</strong> con sertralina y <strong>58 de cada 100</strong> con placebo dijeron sentirse igual o peor que en la visita anterior. Por otro lado, 27 de cada 100 con sertralina y 35 de cada 100 con placebo no alcanzaron el umbral de remisión, un grupo que puede incluir a personas que mejoraron parcialmente.</p>
+      <p><a href="https://discovery.ucl.ac.uk/id/eprint/10082721/1/Gemma_PANDA_RCT_2019.pdf#page=9">Ensayo PANDA · Resultados informados por los participantes</a></p>
+    </article>
+    <article>
+      <h3>¿Cuándo se puede notar algún cambio?</h3>
+      <p>PANDA midió resultados a las 2, 6 y 12 semanas. A las 6 semanas, la medida principal de síntomas depresivos no mostró una diferencia clara frente a placebo, aunque se observaron mejoras en ansiedad y en la percepción de bienestar. A las 12 semanas se observó una reducción de los síntomas depresivos en los análisis secundarios. El momento del cambio puede variar según la persona y el síntoma.</p>
+      <p><a href="https://www.ncbi.nlm.nih.gov/books/NBK551197/">Informe del ensayo PANDA · Resultados</a></p>
+    </article>
+    <article>
+      <h3>¿Cuánto dura el tratamiento?</h3>
+      <p>Para depresión adulta, NICE (Reino Unido) recomienda una primera revisión habitualmente dentro de 2 semanas, antes en determinados casos. Si a las 4 semanas a una dosis terapéutica no hay respuesta, propone revisar el plan con el equipo. Puede ser necesario continuar al menos 6 meses después de la remisión, con revisiones periódicas. La guía no fija una duración máxima general. La duración total se decide según el riesgo de recaída y la evolución.</p>
+      <p><a href="https://www.nice.org.uk/guidance/ng222/chapter/recommendations">NICE NG222 · Inicio, seguimiento y prevención de recaídas</a></p>
+    </article>
+  </div>
+  <details>
+    <summary>Ver resultados y límites de la evidencia</summary>
+    <p>PANDA fue un ensayo aleatorizado en atención primaria del Reino Unido con 655 participantes adultos, con síntomas depresivos de distinta intensidad y con o sin diagnóstico de depresión mayor. El resultado principal fue la puntuación de síntomas depresivos PHQ-9 a las 6 semanas. Las proporciones siguientes corresponden a quienes aportaron datos para cada resultado. La remisión del ensayo se definió como PHQ-9 menor de 10.</p>
+    <div class="table-scroll" role="region" aria-label="Resultados del ensayo PANDA" tabindex="0">
+      <table class="comparison-table">
+        <caption>PANDA · participantes que alcanzaron cada resultado</caption>
+        <thead><tr><th scope="col">Resultado y momento</th><th scope="col">Sertralina</th><th scope="col">Placebo</th><th scope="col">OR ajustada (IC 95 %)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Umbral de remisión · 6 semanas</th><td>169/266 (63 %)</td><td>164/284 (58 %)</td><td>1,30 (0,72–2,34)</td></tr>
+          <tr><th scope="row">Umbral de remisión · 12 semanas</th><td>190/262 (73 %)</td><td>170/263 (65 %)</td><td>1,75 (0,94–3,27)</td></tr>
+          <tr><th scope="row">Dijo sentirse mejor · 2 semanas</th><td>110/279 (39 %)</td><td>89/292 (30 %)</td><td>1,64 (1,06–2,53)</td></tr>
+          <tr><th scope="row">Dijo sentirse mejor · 6 semanas</th><td>157/267 (59 %)</td><td>132/285 (46 %)</td><td>1,90 (1,24–2,91)</td></tr>
+          <tr><th scope="row">Dijo sentirse mejor · 12 semanas</th><td>156/264 (59 %)</td><td>112/265 (42 %)</td><td>2,42 (1,56–3,75)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>OR significa razón de momios. Un intervalo que incluye 1 es compatible con una diferencia nula. Para el desenlace principal a 6 semanas, la razón ajustada de puntuaciones PHQ-9 fue 0,95 (IC 95 % de 0,85 a 1,07). Los datos de sensación de mejoría comparan con la visita previa e incluyen sentirse un poco o mucho mejor.</p>
+    <p>Una revisión sistemática con metaanálisis en red de ensayos de tratamiento agudo en adultos con depresión mayor encontró más respuesta con sertralina que con placebo. La revisión definió respuesta como una reducción de al menos la mitad en la escala empleada. Esa definición y esa población difieren de las de PANDA.</p>
+    <ul><li><a href="https://doi.org/10.1016/S2215-0366(19)30366-9">Lewis et al. · Ensayo PANDA (2019)</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5889788/">Cipriani et al. · Metaanálisis de antidepresivos en depresión mayor (2018)</a></li>
+    <li><a href="#inventario/sertralina">Ficha de sertralina en PharmaMap · registro ISP, precauciones e interacciones</a></li></ul>
+    <p>Fuentes consultadas el 21 de diciembre de 2026. La validación clínica profesional sigue pendiente.</p>
+  </details>
+  <p><strong>Para conversar en consulta</strong> · ¿Qué cambio sería importante para mí y cuándo lo revisaremos?</p>
+</section>
+
 <footer><span>PharmaMap · Atlas farmacológico educativo</span><span>Ps. Enzo Brugueras</span></footer>
 <p class="sr-only" aria-live="polite" id="announcement"></p><p id="error" role="alert" hidden></p>
 </main></body></html>
