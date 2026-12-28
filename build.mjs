@@ -18,13 +18,15 @@ const [html, css, clinical, exploration, substances, comparison, model, interact
 const patients = html.match(/<section id="patients-workspace"[\s\S]*?<\/section>/)[0];
 const patientNotice = patients.match(/<p class="clinical-note">.*?<\/p>/)[0];
 const patientCards = [...patients.matchAll(/<article data-patient-drug="([a-z]+)" hidden>\s*<h2>([^<]+)<\/h2>([\s\S]*?<\/details>)\s*<\/article>/g)];
+const publicSite = new URL('https://pharmamap.enzobrugueras.cl/');
+const patientUrl = id => new URL('pacientes/' + id + '/', publicSite).href;
 const patientNav = patientCards.map(([ , id, title]) =>
   '<a href="../' + id + '/">' + title.split(' ')[0] + '</a>'
 ).join('');
 for (const [, id, title, body] of patientCards) {
   const folder = new URL('dist/pacientes/' + id + '/', root);
   await mkdir(folder, { recursive: true });
-  const canonical = 'https://pharmamap.enzobrugueras.cl/pacientes/' + id + '/';
+  const canonical = patientUrl(id);
   const description = title + ' en personas adultas. Cómo tomarlo, qué esperar, interacciones y cuándo pedir ayuda.';
   await writeFile(new URL('index.html', folder), [
     '<!doctype html><html lang="es"><head><meta charset="utf-8">',
@@ -53,6 +55,21 @@ const deployedIndex = html.replace(/<h2>([^<]+)<\/h2>(?=\s*<div class="expectati
   return card ? heading + '<p><a href="./pacientes/' + card[1] + '/">Abrir ficha individual</a></p>' : heading;
 });
 await writeFile(new URL('dist/index.html', root), deployedIndex, 'utf8');
+
+const sitemapUrls = [publicSite.href, ...patientCards.map(([, id]) => patientUrl(id))];
+await writeFile(new URL('dist/sitemap.xml', root), [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...sitemapUrls.map(url => '  <url><loc>' + url + '</loc></url>'),
+  '</urlset>',
+  ''
+].join('\n'), 'utf8');
+await writeFile(new URL('dist/robots.txt', root), [
+  'User-agent: *',
+  'Allow: /',
+  'Sitemap: ' + new URL('sitemap.xml', publicSite).href,
+  ''
+].join('\n'), 'utf8');
 
 const dataScripts = ['catalogo', 'arsenal', 'clinica'].map((name, index) =>
   '<script type="application/json" id="data-' + name + '">' +
