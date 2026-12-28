@@ -14,6 +14,46 @@ const [html, css, clinical, exploration, substances, comparison, model, interact
   read('src/interaction-view.mjs'), read('src/symptom-view.mjs'), read('src/specialized-view.mjs'), read('src/app.mjs'),
   ...['catalogo', 'arsenal', 'clinica'].map(name => read('data/' + name + '.json'))
 ]);
+
+const patients = html.match(/<section id="patients-workspace"[\s\S]*?<\/section>/)[0];
+const patientNotice = patients.match(/<p class="clinical-note">.*?<\/p>/)[0];
+const patientCards = [...patients.matchAll(/<article data-patient-drug="([a-z]+)" hidden>\s*<h2>([^<]+)<\/h2>([\s\S]*?<\/details>)\s*<\/article>/g)];
+const patientNav = patientCards.map(([ , id, title]) =>
+  '<a href="../' + id + '/">' + title.split(' ')[0] + '</a>'
+).join('');
+for (const [, id, title, body] of patientCards) {
+  const folder = new URL('dist/pacientes/' + id + '/', root);
+  await mkdir(folder, { recursive: true });
+  const canonical = 'https://pharmamap.enzobrugueras.cl/pacientes/' + id + '/';
+  const description = title + ' en personas adultas. Cómo tomarlo, qué esperar, interacciones y cuándo pedir ayuda.';
+  await writeFile(new URL('index.html', folder), [
+    '<!doctype html><html lang="es"><head><meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<meta name="color-scheme" content="dark light">',
+    '<title>' + title + ' · PharmaMap Pacientes</title>',
+    '<meta name="description" content="' + description + '">',
+    '<link rel="canonical" href="' + canonical + '">',
+    '<meta property="og:type" content="website">',
+    '<meta property="og:title" content="' + title + ' · PharmaMap Pacientes">',
+    '<meta property="og:description" content="' + description + '">',
+    '<meta property="og:url" content="' + canonical + '">',
+    '<link rel="stylesheet" href="../../src/style.css"></head><body>',
+    '<a class="skip" href="#main">Ir al contenido</a>',
+    '<header class="top"><a class="brand" href="../../">PharmaMap</a>',
+    '<nav aria-label="Fichas para pacientes">' + patientNav.replace('href="../' + id + '/"', 'aria-current="page" href="../' + id + '/"') + '</nav></header>',
+    '<main id="main" tabindex="-1"><div class="intro"><p class="eyebrow">PharmaMap Pacientes</p><h1>' + title + '</h1></div>',
+    '<section class="surface explore-content expectations" aria-label="Ficha para pacientes">' + patientNotice,
+    body.replace('href="#expectativas/', 'href="../../#expectativas/').replaceAll('<h3>', '<h2>').replaceAll('</h3>', '</h2>'),
+    '</section><footer><span>PharmaMap</span><span>Ps. Enzo Brugueras</span></footer></main></body></html>'
+  ].join('\n'), 'utf8');
+}
+
+const deployedIndex = html.replace(/<h2>([^<]+)<\/h2>(?=\s*<div class="expectations-grid">)/g, (heading, title) => {
+  const card = patientCards.find(([, , patientTitle]) => patientTitle === title);
+  return card ? heading + '<p><a href="./pacientes/' + card[1] + '/">Abrir ficha individual</a></p>' : heading;
+});
+await writeFile(new URL('dist/index.html', root), deployedIndex, 'utf8');
+
 const dataScripts = ['catalogo', 'arsenal', 'clinica'].map((name, index) =>
   '<script type="application/json" id="data-' + name + '">' +
     JSON.stringify(JSON.parse(datasets[index])).replaceAll('<', '\\u003c') + '</script>'

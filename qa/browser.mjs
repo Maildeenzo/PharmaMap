@@ -28,8 +28,9 @@ async function browserPage(width, height, theme, standalone = false) {
   await context.route('**/*', async route => {
     const url = new URL(route.request().url());
     if (url.origin !== origin || !url.pathname.startsWith(base)) return route.abort();
-    const path = url.pathname.slice(base.length) || 'index.html';
-    if (!/^(index\.html|data\/[-\w]+\.json|src\/[-\w]+\.(mjs|css))$/.test(path)) return route.fulfill({ status: 404, body: '' });
+    const relative = url.pathname.slice(base.length);
+    const path = !relative || relative.endsWith('/') ? relative + 'index.html' : relative;
+    if (!/^(index\.html|pacientes\/[a-z]+\/index\.html|data\/[-\w]+\.json|src\/[-\w]+\.(mjs|css))$/.test(path)) return route.fulfill({ status: 404, body: '' });
     const resource = standalone && path === 'index.html' ? '../../PharmaMap.html' : '../dist/' + path;
     await route.fulfill({ body: await readFile(new URL(resource, import.meta.url)),
       contentType: mime[extname(path)] + '; charset=utf-8' });
@@ -110,6 +111,21 @@ try {
     }
     await page.context().close();
   }
+
+  const cardsPage = await browserPage(320, 800, 'dark');
+  for (const drug of ['sertralina', 'fluoxetina', 'escitalopram']) {
+    const response = await cardsPage.goto(origin + base + 'pacientes/' + drug + '/');
+    assert.equal(response.status(), 200);
+    await cardsPage.getByRole('heading', { level: 1, name: new RegExp(drug, 'i') }).waitFor();
+    await cardsPage.getByText('Validación clínica profesional pendiente.', { exact: true }).waitFor();
+    await cardsPage.locator('summary').click();
+    await cardsPage.getByRole('link', { name: /Registro sanitario de Chile/ }).waitFor();
+    await bound(cardsPage, 'ficha/' + drug);
+    await scan(cardsPage, 'ficha/' + drug);
+    await cardsPage.getByRole('link', { name: /estudios frente a placebo/ }).click();
+    await cardsPage.locator('[data-expectations-drug=' + drug + ']').waitFor();
+  }
+  await cardsPage.context().close();
 
   const page = await browserPage(1280, 900, 'dark', true);
   await page.keyboard.press('Tab');
