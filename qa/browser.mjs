@@ -12,7 +12,7 @@ const browser = await chromium.launch({
 });
 const origin = 'https://pharmamap.test';
 const base = '/pharmamap/';
-const pages = ['mapa', 'inventario', 'interacciones', 'sintomas', 'sustancias', 'comparador', 'expectativas'];
+const pages = ['mapa', 'inventario', 'interacciones', 'sintomas', 'sustancias', 'comparador', 'expectativas', 'pacientes'];
 const mime = { '.html': 'text/html', '.css': 'text/css', '.mjs': 'text/javascript', '.json': 'application/json' };
 const errors = [];
 const violations = [];
@@ -87,6 +87,16 @@ try {
           await panel.getByText('Pendiente de revisión profesional', { exact: false }).waitFor();
           await panel.locator('summary').click();
           await panel.getByRole('table').waitFor();
+          await bound(page, label + '/' + drug);
+          await scan(page, label + '/' + drug);
+        }
+      }
+      if (view === 'pacientes') {
+        for (const drug of ['sertralina', 'fluoxetina', 'escitalopram']) {
+          await page.locator('[data-patient-link=' + drug + ']').click();
+          const panel = page.locator('[data-patient-drug=' + drug + ']');
+          await panel.getByRole('heading', { name: new RegExp('^' + drug + ' para la depresión$', 'i') }).waitFor();
+          assert.equal(await page.locator('[data-patient-drug]:visible').count(), 1);
           await bound(page, label + '/' + drug);
           await scan(page, label + '/' + drug);
         }

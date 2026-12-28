@@ -223,7 +223,9 @@ async function start() {
     if (['sertralina', 'fluoxetina', 'escitalopram'].includes(drug.id)) {
       const expectationsLink = make('a', '¿Qué puedo esperar del tratamiento?');
       expectationsLink.href = '#expectativas/' + drug.id;
-      panel.append(expectationsLink);
+      const patientLink = make('a', 'Ver ficha para pacientes');
+      patientLink.href = '#pacientes/' + drug.id;
+      panel.append(expectationsLink, patientLink);
     }
     renderClinical(panel, list, model.profiles.get(drug.id));
   }
@@ -290,7 +292,20 @@ async function start() {
     const substanceMode = route === '#sustancias';
     const comparisonMode = route === '#comparador';
     const expectationsMode = route === '#expectativas';
-    const explorationMode = interactionMode || symptomMode || substanceMode || comparisonMode || expectationsMode;
+    const patientsMode = route === '#pacientes';
+    const explorationMode = interactionMode || symptomMode || substanceMode || comparisonMode || expectationsMode || patientsMode;
+    $('#patients-workspace').hidden = !patientsMode;
+    if (patientsMode) {
+      const tabs = [...document.querySelectorAll('[data-patient-link]')];
+      const selected = tabs.find(tab => tab.dataset.patientLink === detailId) ?? tabs[0];
+      for (const tab of tabs) {
+        if (tab === selected) tab.setAttribute('aria-current', 'true');
+        else tab.removeAttribute('aria-current');
+      }
+      for (const panel of document.querySelectorAll('[data-patient-drug]')) {
+        panel.hidden = panel.dataset.patientDrug !== selected.dataset.patientLink;
+      }
+    }
     $('#expectations-workspace').hidden = !expectationsMode;
     if (expectationsMode) {
       const tabs = [...document.querySelectorAll('[data-expectations-link]')];
@@ -314,7 +329,8 @@ async function start() {
       '#sintomas': 'Buscador inverso de síntomas',
       '#sustancias': 'Sustancias psicoactivas',
       '#comparador': 'Comparador de medicamentos',
-      '#expectativas': '¿Qué puedo esperar del tratamiento?'
+      '#expectativas': '¿Qué puedo esperar del tratamiento?',
+      '#pacientes': 'PharmaMap Pacientes'
     };
     const subtitles = {
       '#inventario': 'Consulta las presentaciones por principio activo y familia.',
@@ -322,7 +338,8 @@ async function start() {
       '#sintomas': 'Consulta los medicamentos asociados a una manifestación en las fuentes revisadas.',
       '#sustancias': 'Explora las relaciones documentadas entre exposiciones y medicamentos del inventario.',
       '#comparador': 'Contrasta de dos a cuatro medicamentos por campo y fuente.',
-      '#expectativas': 'Beneficios frente a placebo, tiempos de revisión y duración del tratamiento.'
+      '#expectativas': 'Beneficios frente a placebo, tiempos de revisión y duración del tratamiento.',
+      '#pacientes': 'Busca tu medicamento y revisa cómo tomarlo, qué esperar y cuándo pedir ayuda.'
     };
     $('#title').textContent = titles[route] || 'Mapa farmacológico';
     $('#subtitle').textContent = subtitles[route] || 'Explora el inventario por familia y consulta la ficha de cada principio activo.';
