@@ -1,7 +1,7 @@
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 const root = new URL('./', import.meta.url);
 await mkdir(new URL('dist/', root), { recursive: true });
-for (const item of ['index.html', 'data', 'src']) {
+for (const item of ['index.html', 'data', 'src', 'assets']) {
   await cp(new URL(item, root), new URL('dist/' + item, root), { recursive: true });
 }
 console.log('Sitio estático generado en dist/');
@@ -27,18 +27,33 @@ for (const [, id, title, body] of patientCards) {
   const folder = new URL('dist/pacientes/' + id + '/', root);
   await mkdir(folder, { recursive: true });
   const canonical = patientUrl(id);
+  const socialTitle = title + ' · PharmaMap Pacientes';
+  const imageUrl = new URL('assets/social/' + id + '.png', publicSite).href;
+  const imageAlt = 'PharmaMap Pacientes. ' + title + '. Ps. Enzo Brugueras.';
   const description = title + ' en personas adultas. Cómo tomarlo, qué esperar, interacciones y cuándo pedir ayuda.';
   await writeFile(new URL('index.html', folder), [
     '<!doctype html><html lang="es"><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
     '<meta name="color-scheme" content="dark light">',
-    '<title>' + title + ' · PharmaMap Pacientes</title>',
+    '<title>' + socialTitle + '</title>',
     '<meta name="description" content="' + description + '">',
     '<link rel="canonical" href="' + canonical + '">',
     '<meta property="og:type" content="website">',
-    '<meta property="og:title" content="' + title + ' · PharmaMap Pacientes">',
+    '<meta property="og:title" content="' + socialTitle + '">',
     '<meta property="og:description" content="' + description + '">',
     '<meta property="og:url" content="' + canonical + '">',
+    '<meta property="og:site_name" content="PharmaMap Pacientes">',
+    '<meta property="og:locale" content="es_CL">',
+    '<meta property="og:image" content="' + imageUrl + '">',
+    '<meta property="og:image:type" content="image/png">',
+    '<meta property="og:image:width" content="1200">',
+    '<meta property="og:image:height" content="630">',
+    '<meta property="og:image:alt" content="' + imageAlt + '">',
+    '<meta name="twitter:card" content="summary_large_image">',
+    '<meta name="twitter:title" content="' + socialTitle + '">',
+    '<meta name="twitter:description" content="' + description + '">',
+    '<meta name="twitter:image" content="' + imageUrl + '">',
+    '<meta name="twitter:image:alt" content="' + imageAlt + '">',
     '<link rel="stylesheet" href="../../src/style.css"></head><body>',
     '<a class="skip" href="#main">Ir al contenido</a>',
     '<header class="top"><a class="brand" href="../../">PharmaMap</a>',
