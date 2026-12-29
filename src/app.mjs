@@ -431,7 +431,7 @@ async function start() {
   }
   let saved;
   try { saved = localStorage.getItem('pharmamap-theme'); } catch {}
-  applyTheme(saved === 'light' ? 'light' : 'dark');
+  applyTheme(saved === 'dark' ? 'dark' : 'light');
   $('#theme').addEventListener('click', () => {
     applyTheme(root.dataset.theme === 'light' ? 'dark' : 'light');
     try { localStorage.setItem('pharmamap-theme', root.dataset.theme); } catch {}
