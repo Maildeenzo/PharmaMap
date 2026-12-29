@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 const root = new URL('./', import.meta.url);
 await mkdir(new URL('dist/', root), { recursive: true });
@@ -14,6 +15,9 @@ const [html, css, clinical, exploration, substances, comparison, model, interact
   read('src/interaction-view.mjs'), read('src/symptom-view.mjs'), read('src/specialized-view.mjs'), read('src/app.mjs'),
   ...['catalogo', 'arsenal', 'clinica'].map(name => read('data/' + name + '.json'))
 ]);
+
+const stylesheet = 'src/style.' + createHash('sha256').update(css).digest('hex').slice(0, 12) + '.css';
+await writeFile(new URL('dist/' + stylesheet, root), css, 'utf8');
 
 const patients = html.match(/<section id="patients-workspace"[\s\S]*?<\/section>(?=\s*<footer>)/)[0];
 const patientNotice = patients.match(/<p class="clinical-note">.*?<\/p>/)[0];
@@ -54,7 +58,7 @@ for (const [, id, title, body] of patientCards) {
     '<meta name="twitter:description" content="' + description + '">',
     '<meta name="twitter:image" content="' + imageUrl + '">',
     '<meta name="twitter:image:alt" content="' + imageAlt + '">',
-    '<link rel="stylesheet" href="../../src/style.css"></head><body>',
+    '<link rel="stylesheet" href="../../' + stylesheet + '"></head><body>',
     '<a class="skip" href="#main">Ir al contenido</a>',
     '<header class="top"><a class="brand" href="../../">PharmaMap</a>',
     '<nav aria-label="Fichas para pacientes">' + patientNav.replace('href="../' + id + '/"', 'aria-current="page" href="../' + id + '/"') + '</nav></header>',
@@ -68,7 +72,7 @@ for (const [, id, title, body] of patientCards) {
 const deployedIndex = html.replace(/(<article data-patient-drug="([a-z]+)" hidden>\s*<h2>[^<]+<\/h2>)/g,
   (heading, _, id) => heading + '<p><a href="./pacientes/' + id + '/">Abrir ficha individual</a></p>'
 );
-await writeFile(new URL('dist/index.html', root), deployedIndex, 'utf8');
+await writeFile(new URL('dist/index.html', root), deployedIndex.replace('href="./src/style.css"', 'href="./' + stylesheet + '"'), 'utf8');
 
 const sitemapUrls = [publicSite.href, ...patientCards.map(([, id]) => patientUrl(id))];
 await writeFile(new URL('dist/sitemap.xml', root), [

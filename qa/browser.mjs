@@ -30,7 +30,7 @@ async function browserPage(width, height, theme, standalone = false) {
     if (url.origin !== origin || !url.pathname.startsWith(base)) return route.abort();
     const relative = url.pathname.slice(base.length);
     const path = !relative || relative.endsWith('/') ? relative + 'index.html' : relative;
-    if (!/^(index\.html|pacientes\/[a-z]+\/index\.html|data\/[-\w]+\.json|src\/[-\w]+\.(mjs|css))$/.test(path)) return route.fulfill({ status: 404, body: '' });
+    if (!/^(index\.html|pacientes\/[a-z]+\/index\.html|data\/[-\w]+\.json|src\/[-\w]+(?:\.[a-f0-9]{12})?\.(mjs|css))$/.test(path)) return route.fulfill({ status: 404, body: '' });
     const resource = standalone && path === 'index.html' ? '../../PharmaMap.html' : '../dist/' + path;
     await route.fulfill({ body: await readFile(new URL(resource, import.meta.url)),
       contentType: mime[extname(path)] + '; charset=utf-8' });
@@ -120,6 +120,15 @@ try {
     await cardsPage.getByText('Validación clínica profesional pendiente.', { exact: true }).waitFor();
     const study = cardsPage.locator('.patient-study');
     assert.equal(await study.count(), 1);
+    for (const group of ['treatment', 'placebo']) {
+      const fill = await study.locator('.patient-study-' + group + ' .patient-study-dots').evaluate(el => {
+        const style = getComputedStyle(el, '::before');
+        return { content: style.content, background: style.backgroundImage, clip: style.clipPath };
+      });
+      assert.notEqual(fill.content, 'none', drug + '/' + group);
+      assert.match(fill.background, /radial-gradient/, drug + '/' + group);
+      assert.match(fill.clip, /^polygon/, drug + '/' + group);
+    }
     const difference = { sertralina: 17, fluoxetina: 21, escitalopram: 13 }[drug];
     await study.getByText(/una pastilla parecida/).waitFor();
     await study.getByText('Ver la diferencia', { exact: true }).press('Enter');
