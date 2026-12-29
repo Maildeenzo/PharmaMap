@@ -294,7 +294,7 @@ nav a { display: inline-flex; align-items: center; }
   border-radius: 1rem;
   background: #0c1728;
 }
-.patient-study-sertraline { --study-tone: var(--study-mint); }
+.patient-study-treatment { --study-tone: var(--study-mint); }
 .patient-study-placebo { --study-tone: var(--study-purple); }
 .patient-study .patient-study-label { color: var(--study-tone); font-weight: 800; margin: 0; overflow-wrap: anywhere; }
 .patient-study .patient-study-count { color: var(--study-ink); margin: 0 0 .55rem; }
@@ -311,7 +311,7 @@ nav a { display: inline-flex; align-items: center; }
   content: "";
   background: radial-gradient(circle closest-side, var(--study-tone) 67%, transparent 74%) 0 0 / 10% 10%;
 }
-.patient-study-sertraline .patient-study-dots::before {
+.patient-study-treatment .patient-study-dots::before {
   clip-path: polygon(0 0,100% 0,100% 50%,90% 50%,90% 60%,0 60%);
 }
 .patient-study-placebo .patient-study-dots::before {
@@ -348,3 +348,16 @@ nav a { display: inline-flex; align-items: center; }
 .patient-study .patient-study-reveal strong { color: var(--study-gold); }
 .patient-study .patient-study-source a { color: #aff4df; }
 .patient-study summary:focus-visible { outline-color: var(--study-mint); }
+
+.patient-study[data-study] .patient-study-treatment .patient-study-dots::before {
+  clip-path: polygon(0 0,100% 0,100% 50%,50% 50%,50% 60%,0 60%);
+}
+.patient-study[data-study="fluoxetina"] .patient-study-placebo .patient-study-dots::before {
+  clip-path: polygon(0 0,100% 0,100% 30%,40% 30%,40% 40%,0 40%);
+}
+.patient-study[data-study="fluoxetina"] .patient-study-extra {
+  clip-path: polygon(40% 30%,100% 30%,100% 50%,50% 50%,50% 60%,0 60%,0 40%,40% 40%);
+}
+.patient-study[data-study="escitalopram"] .patient-study-extra {
+  clip-path: polygon(20% 40%,100% 40%,100% 50%,50% 50%,50% 60%,0 60%,0 50%,20% 50%);
+}
