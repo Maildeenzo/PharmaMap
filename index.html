@@ -33,6 +33,12 @@
 .brand-footer { display:flex; align-items:center; gap:.6rem; }
 .brand-footer .brand-logo { display:block; width:112px; max-width:100%; height:auto; border-radius:.45rem; }
 @media (max-width:650px) { .brand-intro .brand-logo { width:140px; } .brand-intro-copy { flex-basis:100%; } }
+.patient-share { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem .85rem; margin:.8rem 0 1.1rem; }
+.patient-share button { background:var(--accent); color:var(--bg); border-color:var(--accent); font-weight:700; min-height:44px; padding:.6rem .9rem; }
+.patient-share button:hover { background:var(--panel); color:var(--accent); }
+.patient-share-status { font-size:.88rem; color:var(--text); }
+.patient-share-fallback { flex-basis:100%; }
+.patient-share-fallback input { margin-top:.3rem; }
 </style>
 <script type="module" src="./src/app.mjs"></script>
 </head>
@@ -245,6 +251,7 @@
   <p class="clinical-note">Fichas gratuitas para personas adultas y sus cuidadores. <strong>Validación clínica profesional pendiente.</strong> Revisa las instrucciones de tu receta con tu equipo tratante o químico farmacéutico.</p>
   <article data-patient-drug="sertralina" hidden>
     <h2>Sertralina para la depresión</h2>
+    <div class="patient-share"><button type="button" data-share-url="https://pharmamap.enzobrugueras.cl/pacientes/sertralina/">Compartir ficha</button><span class="patient-share-status" role="status" aria-live="polite"></span><div class="patient-share-fallback" hidden><label>Enlace para copiar<input type="url" readonly value="https://pharmamap.enzobrugueras.cl/pacientes/sertralina/"></label></div></div>
     <section class="patient-study" aria-label="Sertralina en el estudio PANDA">
       <p class="patient-study-time"><span aria-hidden="true">◷</span> A las 12 semanas</p>
       <h3>¿Cuántas personas dijeron sentirse mejor?</h3>
@@ -296,6 +303,7 @@
   </article>
   <article data-patient-drug="fluoxetina" hidden>
     <h2>Fluoxetina para la depresión</h2>
+    <div class="patient-share"><button type="button" data-share-url="https://pharmamap.enzobrugueras.cl/pacientes/fluoxetina/">Compartir ficha</button><span class="patient-share-status" role="status" aria-live="polite"></span><div class="patient-share-fallback" hidden><label>Enlace para copiar<input type="url" readonly value="https://pharmamap.enzobrugueras.cl/pacientes/fluoxetina/"></label></div></div>
     <section class="patient-study" data-study="fluoxetina" aria-label="Fluoxetina frente a placebo">
       <p class="patient-study-time"><span aria-hidden="true">◷</span> A las 6 semanas</p>
       <h3>¿A cuántas personas les bajaron mucho los síntomas?</h3>
@@ -346,6 +354,7 @@
   </article>
   <article data-patient-drug="escitalopram" hidden>
     <h2>Escitalopram para la depresión</h2>
+    <div class="patient-share"><button type="button" data-share-url="https://pharmamap.enzobrugueras.cl/pacientes/escitalopram/">Compartir ficha</button><span class="patient-share-status" role="status" aria-live="polite"></span><div class="patient-share-fallback" hidden><label>Enlace para copiar<input type="url" readonly value="https://pharmamap.enzobrugueras.cl/pacientes/escitalopram/"></label></div></div>
     <section class="patient-study" data-study="escitalopram" aria-label="Escitalopram frente a placebo">
       <p class="patient-study-time"><span aria-hidden="true">◷</span> A las 8 semanas</p>
       <h3>¿A cuántas personas les bajaron mucho los síntomas?</h3>
@@ -398,7 +407,32 @@
 
 <footer><span>PharmaMap · Atlas farmacológico educativo</span><span class="brand-footer"><img class="brand-logo" src="./assets/social/enzo-logo.webp" width="2000" height="2000" alt=""><span>Ps. Enzo Brugueras</span></span></footer>
 <p class="sr-only" aria-live="polite" id="announcement"></p><p id="error" role="alert" hidden></p>
-</main></body></html>
+</main>
+<script id="share-script">
+  document.addEventListener('click', async (event) => {
+    const button = event.target.closest('button[data-share-url]');
+    if (!button) return;
+    const box = button.closest('.patient-share');
+    const status = box.querySelector('.patient-share-status');
+    const fallback = box.querySelector('.patient-share-fallback');
+    const input = fallback.querySelector('input');
+    const url = button.dataset.shareUrl;
+    status.textContent = '';
+    fallback.hidden = true;
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(url);
+      status.textContent = 'Enlace copiado. Puedes pegarlo en WhatsApp o donde quieras compartirlo.';
+    } catch {
+      fallback.hidden = false;
+      input.value = url;
+      input.focus();
+      input.select();
+      status.textContent = 'Copia el enlace seleccionado para compartir la ficha.';
+    }
+  });
+</script>
+</body></html>
 
 
 

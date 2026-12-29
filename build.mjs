@@ -19,6 +19,7 @@ const [html, css, clinical, exploration, substances, comparison, model, interact
 const stylesheet = 'src/style.' + createHash('sha256').update(css).digest('hex').slice(0, 12) + '.css';
 await writeFile(new URL('dist/' + stylesheet, root), css, 'utf8');
 
+const shareScript = html.match(/<script id="share-script">[\s\S]*?<\/script>/)[0];
 const brandStyle = html.match(/<style id="brand-style">[\s\S]*?<\/style>/)[0];
 const brandLogo = '<img class="brand-logo" src="../../assets/social/enzo-logo.webp" width="2000" height="2000" alt="Logo de Enzo Brugueras, psicólogo clínico">';
 const brandIcon = '<img class="brand-icon" src="../../assets/social/enzo-icon.png" width="128" height="128" alt="">';
@@ -69,7 +70,7 @@ for (const [, id, title, body] of patientCards) {
     '<main id="main" tabindex="-1"><div class="intro brand-intro"><div class="brand-intro-copy"><p class="eyebrow">PharmaMap Pacientes</p><h1>' + title + '</h1></div>' + brandLogo + '</div>',
     '<section class="surface explore-content expectations" aria-label="Ficha para pacientes">' + patientNotice,
     body.replace('href="#expectativas/', 'href="../../#expectativas/').replaceAll('<h3>', '<h2>').replaceAll('</h3>', '</h2>'),
-    '</section><footer><span>PharmaMap</span><span class="brand-footer">' + brandLogo.replace('alt="Logo de Enzo Brugueras, psicólogo clínico"','alt=""') + '<span>Ps. Enzo Brugueras</span></span></footer></main></body></html>'
+    '</section><footer><span>PharmaMap</span><span class="brand-footer">' + brandLogo.replace('alt="Logo de Enzo Brugueras, psicólogo clínico"','alt=""') + '<span>Ps. Enzo Brugueras</span></span></footer></main>' + shareScript + '</body></html>'
   ].join('\n'), 'utf8');
 }
 
