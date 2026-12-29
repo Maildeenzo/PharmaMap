@@ -250,3 +250,101 @@ nav a { display: inline-flex; align-items: center; }
 .expectations-picker a { display: inline-block; padding: .4rem .7rem; border: 1px solid var(--control-line); border-radius: .5rem; }
 .expectations-picker a[aria-current] { color: var(--text); background: var(--notice); font-weight: 700; }
 .expectations [data-expectations-drug] { margin-top: 1rem; }
+
+/* Comparación visual del ensayo PANDA */
+.patient-study {
+  --study-ink: #f7f9ff;
+  --study-muted: #c0cfe2;
+  --study-mint: #77efbe;
+  --study-purple: #d7c3ff;
+  --study-gold: #ffdb87;
+  margin: 1rem 0 1.5rem;
+  padding: clamp(1rem, 4vw, 2.6rem);
+  border: 1px solid #456184;
+  border-radius: 1.45rem;
+  color: var(--study-ink);
+  background: radial-gradient(ellipse at 100% 0%, #2f2852, transparent 62%), linear-gradient(150deg, #123346, #0e1a2c 75%);
+}
+.patient-study .patient-study-time {
+  display: inline-block;
+  margin: 0 0 .8rem;
+  padding: .35rem .85rem;
+  border-radius: 2rem;
+  background: #254b5c;
+  color: #e6faff;
+  font-weight: 750;
+}
+.patient-study :is(h2, h3) {
+  max-width: 23ch;
+  font-size: clamp(1.55rem, 4vw, 2.8rem);
+  line-height: 1.13;
+  letter-spacing: -.035em;
+}
+.patient-study .patient-study-intro { max-width: 57ch; margin: .9rem 0 1.25rem; color: var(--study-muted); }
+.patient-study-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.45rem, 2vw, 1rem);
+  max-width: 39rem;
+}
+.patient-study-group {
+  min-width: 0;
+  padding: clamp(.45rem, 2vw, 1rem);
+  border: 1px solid #4b607d;
+  border-radius: 1rem;
+  background: #0c1728;
+}
+.patient-study-sertraline { --study-tone: var(--study-mint); }
+.patient-study-placebo { --study-tone: var(--study-purple); }
+.patient-study .patient-study-label { color: var(--study-tone); font-weight: 800; margin: 0; overflow-wrap: anywhere; }
+.patient-study .patient-study-count { color: var(--study-ink); margin: 0 0 .55rem; }
+.patient-study-count strong { font-size: clamp(1.6rem, 5vw, 2.9rem); line-height: 1.15; }
+.patient-study-dots {
+  position: relative;
+  width: min(100%, 13rem);
+  aspect-ratio: 1;
+  background: radial-gradient(circle closest-side, transparent 48%, #8194b1 53% 66%, transparent 72%) 0 0 / 10% 10%;
+}
+.patient-study-dots::before, .patient-study-extra {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: radial-gradient(circle closest-side, var(--study-tone) 67%, transparent 74%) 0 0 / 10% 10%;
+}
+.patient-study-sertraline .patient-study-dots::before {
+  clip-path: polygon(0 0,100% 0,100% 50%,90% 50%,90% 60%,0 60%);
+}
+.patient-study-placebo .patient-study-dots::before {
+  clip-path: polygon(0 0,100% 0,100% 40%,20% 40%,20% 50%,0 50%);
+}
+.patient-study-extra {
+  --study-tone: var(--study-gold);
+  opacity: 0;
+  clip-path: polygon(20% 40%,100% 40%,100% 50%,90% 50%,90% 60%,0 60%,0 50%,20% 50%);
+}
+.patient-study:has(.patient-study-reveal[open]) .patient-study-extra { opacity: 1; animation: study-highlight .7s ease-out; }
+@keyframes study-highlight {
+  from { opacity: 0; }
+  50% { opacity: 1; filter: brightness(1.3); }
+  to { opacity: 1; filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .patient-study:has(.patient-study-reveal[open]) .patient-study-extra { animation: none; }
+}
+.patient-study .patient-study-key, .patient-study .patient-study-context, .patient-study .patient-study-review {
+  color: var(--study-muted);
+  margin: .75rem 0;
+}
+.patient-study .patient-study-reveal, .patient-study .patient-study-source { border-color: #576c88; color: var(--study-ink); }
+.patient-study .patient-study-reveal > summary {
+  width: fit-content;
+  padding: .6rem .95rem;
+  border-radius: .75rem;
+  background: var(--study-gold);
+  color: #312204;
+  font-weight: 850;
+}
+.patient-study .patient-study-reveal[open] p { margin: .75rem 0 .25rem; }
+.patient-study .patient-study-reveal strong { color: var(--study-gold); }
+.patient-study .patient-study-source a { color: #aff4df; }
+.patient-study summary:focus-visible { outline-color: var(--study-mint); }

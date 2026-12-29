@@ -118,7 +118,17 @@ try {
     assert.equal(response.status(), 200);
     await cardsPage.getByRole('heading', { level: 1, name: new RegExp(drug, 'i') }).waitFor();
     await cardsPage.getByText('Validación clínica profesional pendiente.', { exact: true }).waitFor();
-    await cardsPage.locator('summary').click();
+    const study = cardsPage.locator('.patient-study');
+    assert.equal(await study.count(), drug === 'sertralina' ? 1 : 0);
+    if (drug === 'sertralina') {
+      await study.getByText(/una pastilla parecida/).waitFor();
+      await study.getByText('Ver la diferencia', { exact: true }).press('Enter');
+      await study.getByText('17 personas más de cada 100', { exact: true }).waitFor();
+      const extra = study.locator('.patient-study-extra');
+      assert.equal(await extra.evaluate(el => getComputedStyle(el).opacity), '1');
+      assert.equal(await extra.evaluate(el => getComputedStyle(el).animationName), 'none');
+    }
+    await cardsPage.getByText('Fuentes y presentación de referencia', { exact: true }).click();
     await cardsPage.getByRole('link', { name: /Registro sanitario de Chile/ }).waitFor();
     await bound(cardsPage, 'ficha/' + drug);
     await scan(cardsPage, 'ficha/' + drug);

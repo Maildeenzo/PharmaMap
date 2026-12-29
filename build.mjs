@@ -15,7 +15,7 @@ const [html, css, clinical, exploration, substances, comparison, model, interact
   ...['catalogo', 'arsenal', 'clinica'].map(name => read('data/' + name + '.json'))
 ]);
 
-const patients = html.match(/<section id="patients-workspace"[\s\S]*?<\/section>/)[0];
+const patients = html.match(/<section id="patients-workspace"[\s\S]*?<\/section>(?=\s*<footer>)/)[0];
 const patientNotice = patients.match(/<p class="clinical-note">.*?<\/p>/)[0];
 const patientCards = [...patients.matchAll(/<article data-patient-drug="([a-z]+)" hidden>\s*<h2>([^<]+)<\/h2>([\s\S]*?<\/details>)\s*<\/article>/g)];
 const publicSite = new URL('https://pharmamap.enzobrugueras.cl/');
@@ -65,10 +65,9 @@ for (const [, id, title, body] of patientCards) {
   ].join('\n'), 'utf8');
 }
 
-const deployedIndex = html.replace(/<h2>([^<]+)<\/h2>(?=\s*<div class="expectations-grid">)/g, (heading, title) => {
-  const card = patientCards.find(([, , patientTitle]) => patientTitle === title);
-  return card ? heading + '<p><a href="./pacientes/' + card[1] + '/">Abrir ficha individual</a></p>' : heading;
-});
+const deployedIndex = html.replace(/(<article data-patient-drug="([a-z]+)" hidden>\s*<h2>[^<]+<\/h2>)/g,
+  (heading, _, id) => heading + '<p><a href="./pacientes/' + id + '/">Abrir ficha individual</a></p>'
+);
 await writeFile(new URL('dist/index.html', root), deployedIndex, 'utf8');
 
 const sitemapUrls = [publicSite.href, ...patientCards.map(([, id]) => patientUrl(id))];
