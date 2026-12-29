@@ -1,22 +1,22 @@
 * { box-sizing: border-box; }
 :root {
   color-scheme: dark;
-  --bg: #10231d; --panel: #182e25; --canvas: #122820; --line: #355748;
-  --text: #f6f2e6; --sub: #c3d3c6; --accent: #dce781; --dot-grid: #365649;
-  --notice: #213e31; --hover: #254537;
+  --bg: #10251C; --panel: #183328; --canvas: #142B21; --line: #365846;
+  --text: #FAF9E5; --sub: #C9DFD0; --accent: #A9D8B8; --dot-grid: #355744;
+  --notice: #244335; --hover: #2C4B39;
   --mint: #71e6cc; --violet: #baadff; --blue: #83beff; --amber: #ffd285;
   --pink: #f7a9d0; --lime: #cce88b; --orange: #ffb290; --cyan: #82deef; --neutral: #b3c4da;
 }
 :root:not([data-theme="dark"]) {
   color-scheme: light;
-  --bg: #f2eee4; --panel: #fffdf6; --canvas: #faf6eb; --line: #c3cabc;
-  --text: #193a2f; --sub: #405e51; --accent: #165844; --dot-grid: #d5dece;
-  --notice: #e7eddb; --hover: #e9eddb;
+  --bg: #FAF9E5; --panel: #FFFEF5; --canvas: #F3F3E4; --line: #C8D6C4;
+  --text: #19392A; --sub: #405E4B; --accent: #0B7847; --dot-grid: #D6E1CD;
+  --notice: #E1EDDB; --hover: #E7EFE0;
   --mint: #006653; --violet: #543da0; --blue: #235f9e; --amber: #78500b;
   --pink: #932658; --lime: #4c620f; --orange: #923c1c; --cyan: #136873; --neutral: #405875;
 }
-:root { --control-line: #829c8d; }
-:root:not([data-theme="dark"]) { --control-line: #687f70; }
+:root { --control-line: #88AE98; }
+:root:not([data-theme="dark"]) { --control-line: #617F6B; }
 [data-color="mint"] { --tone: var(--mint); }
 [data-color="violet"] { --tone: var(--violet); }
 [data-color="blue"] { --tone: var(--blue); }
@@ -253,8 +253,8 @@ nav a { display: inline-flex; align-items: center; }
 
 /* Comparación visual del ensayo PANDA */
 .patient-study {
-  --study-ink: #fcf7e8;
-  --study-muted: #d7e2d1;
+  --study-ink: #FAF9E5;
+  --study-muted: #DCE9D7;
   --study-mint: #8ae3b6;
   --study-sand: #e3cba7;
   --study-gold: #ffdb87;
@@ -263,7 +263,7 @@ nav a { display: inline-flex; align-items: center; }
   border: 1px solid #527563;
   border-radius: 1.45rem;
   color: var(--study-ink);
-  background: radial-gradient(ellipse at 100% 0%, #3b6347, transparent 65%), linear-gradient(150deg, #11533e, #14372c 80%);
+  background: radial-gradient(ellipse at 100% 0%, #245A40, transparent 65%), linear-gradient(150deg, #075435, #15372A 80%);
 }
 .patient-study .patient-study-time {
   display: inline-block;
@@ -363,26 +363,28 @@ nav a { display: inline-flex; align-items: center; }
 }
 
 
-/* Identidad editorial del atlas y las fichas. */
+/* Identidad editorial PharmaMap / Enzo Brugueras.
+   Verde de marca #0B7847, crema #FAF9E5 y salvia #80B697.
+   Los colores semanticos de familias e interacciones permanecen independientes. */
 .top { background: var(--panel); }
-.mark { background: #dce781; color: #173b2e; }
+.mark { background: var(--accent); color: var(--bg); }
 .intro {
   margin-bottom: 1rem;
   padding: clamp(1.2rem, 5vw, 3.4rem);
-  border-inline-start: clamp(.4rem, 2vw, 1.15rem) solid #dce781;
+  border-inline-start: clamp(.4rem, 2vw, 1.15rem) solid #80B697;
   border-radius: .85rem;
-  background: radial-gradient(ellipse at 100% 0%, #28674d, transparent 65%), #104b39;
-  color: #fff9ea;
+  background: radial-gradient(ellipse at 100% 0%, #0B7847, transparent 65%), #075435;
+  color: #FAF9E5;
 }
-.intro .eyebrow { color: #e8ef9c; letter-spacing: .09em; }
-.intro #subtitle { max-width: 60ch; color: #e3eee1; }
+.intro .eyebrow { color: #FAF9E5; letter-spacing: .09em; }
+.intro #subtitle { max-width: 60ch; color: #F0F6E8; }
 .intro h1 {
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 500;
   letter-spacing: -.035em;
   overflow-wrap: anywhere;
 }
-.intro :focus-visible { outline-color: #e8ef9c; }
+.intro :focus-visible { outline-color: #FAF9E5; }
 .expectations-grid > article {
   background: var(--canvas);
   border-radius: .8rem;
