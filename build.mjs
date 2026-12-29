@@ -19,6 +19,9 @@ const [html, css, clinical, exploration, substances, comparison, model, interact
 const stylesheet = 'src/style.' + createHash('sha256').update(css).digest('hex').slice(0, 12) + '.css';
 await writeFile(new URL('dist/' + stylesheet, root), css, 'utf8');
 
+const brandStyle = html.match(/<style id="brand-style">[\s\S]*?<\/style>/)[0];
+const brandLogo = '<img class="brand-logo" src="../../assets/social/enzo-logo.webp" width="2000" height="2000" alt="Logo de Enzo Brugueras, psicólogo clínico">';
+const brandIcon = '<img class="brand-icon" src="../../assets/social/enzo-icon.png" width="128" height="128" alt="">';
 const patients = html.match(/<section id="patients-workspace"[\s\S]*?<\/section>(?=\s*<footer>)/)[0];
 const patientNotice = patients.match(/<p class="clinical-note">.*?<\/p>/)[0];
 const patientCards = [...patients.matchAll(/<article data-patient-drug="([a-z]+)" hidden>\s*<h2>([^<]+)<\/h2>([\s\S]*?<\/details>)\s*<\/article>/g)];
@@ -32,7 +35,7 @@ for (const [, id, title, body] of patientCards) {
   await mkdir(folder, { recursive: true });
   const canonical = patientUrl(id);
   const socialTitle = title + ' · PharmaMap Pacientes';
-  const imageUrl = new URL('assets/social/' + id + '.png', publicSite).href;
+  const imageUrl = new URL('assets/social/brand-' + id + '.png', publicSite).href;
   const imageAlt = 'PharmaMap Pacientes. ' + title + '. Ps. Enzo Brugueras.';
   const description = title + ' en personas adultas. Cómo tomarlo, qué esperar, interacciones y cuándo pedir ayuda.';
   await writeFile(new URL('index.html', folder), [
@@ -58,14 +61,15 @@ for (const [, id, title, body] of patientCards) {
     '<meta name="twitter:description" content="' + description + '">',
     '<meta name="twitter:image" content="' + imageUrl + '">',
     '<meta name="twitter:image:alt" content="' + imageAlt + '">',
-    '<link rel="stylesheet" href="../../' + stylesheet + '"></head><body>',
+    '<link rel="icon" type="image/png" href="../../assets/social/enzo-icon.png">',
+    '<link rel="stylesheet" href="../../' + stylesheet + '">' + brandStyle + '</head><body>',
     '<a class="skip" href="#main">Ir al contenido</a>',
-    '<header class="top"><a class="brand" href="../../">PharmaMap</a>',
+    '<header class="top"><a class="brand" href="../../">' + brandIcon + ' PharmaMap</a>',
     '<nav aria-label="Fichas para pacientes">' + patientNav.replace('href="../' + id + '/"', 'aria-current="page" href="../' + id + '/"') + '</nav></header>',
-    '<main id="main" tabindex="-1"><div class="intro"><p class="eyebrow">PharmaMap Pacientes</p><h1>' + title + '</h1></div>',
+    '<main id="main" tabindex="-1"><div class="intro brand-intro"><div class="brand-intro-copy"><p class="eyebrow">PharmaMap Pacientes</p><h1>' + title + '</h1></div>' + brandLogo + '</div>',
     '<section class="surface explore-content expectations" aria-label="Ficha para pacientes">' + patientNotice,
     body.replace('href="#expectativas/', 'href="../../#expectativas/').replaceAll('<h3>', '<h2>').replaceAll('</h3>', '</h2>'),
-    '</section><footer><span>PharmaMap</span><span>Ps. Enzo Brugueras</span></footer></main></body></html>'
+    '</section><footer><span>PharmaMap</span><span class="brand-footer">' + brandLogo.replace('alt="Logo de Enzo Brugueras, psicólogo clínico"','alt=""') + '<span>Ps. Enzo Brugueras</span></span></footer></main></body></html>'
   ].join('\n'), 'utf8');
 }
 
@@ -94,7 +98,9 @@ const dataScripts = ['catalogo', 'arsenal', 'clinica'].map((name, index) =>
     JSON.stringify(JSON.parse(datasets[index])).replaceAll('<', '\\u003c') + '</script>'
 );
 const script = [clinical, exploration, substances, comparison, model, interactions, symptoms, specialized, app].map(source => source.replace(/^import .*?;\r?\n/gm, "")).join("\n");
-const standalone = html
+const embeddedIcon = 'data:image/png;base64,' + (await readFile(new URL('assets/social/enzo-icon.png',root))).toString('base64');
+const embeddedLogo = 'data:image/webp;base64,' + (await readFile(new URL('assets/social/enzo-logo.webp',root))).toString('base64');
+const standalone = html.replaceAll('./assets/social/enzo-icon.png',embeddedIcon).replaceAll('./assets/social/enzo-logo.webp',embeddedLogo)
   .replace('<link rel="stylesheet" href="./src/style.css">', () => '<style>' + css + '</style>')
   .replace('<script type="module" src="./src/app.mjs"></script>',
     () => dataScripts.join('\n') + '\n<script type="module">' + script + '</script>');

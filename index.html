@@ -7,16 +7,43 @@
 <meta name="color-scheme" content="dark light">
 <title>PharmaMap · Atlas farmacológico</title>
 <link rel="stylesheet" href="./src/style.css">
+<link rel="canonical" href="https://pharmamap.enzobrugueras.cl/">
+<link rel="icon" type="image/png" href="./assets/social/enzo-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PharmaMap">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="PharmaMap · Atlas farmacológico">
+<meta property="og:description" content="Atlas educativo para explorar medicamentos, familias e interacciones en salud mental. Ps. Enzo Brugueras.">
+<meta property="og:url" content="https://pharmamap.enzobrugueras.cl/">
+<meta property="og:image" content="https://pharmamap.enzobrugueras.cl/assets/social/brand-atlas.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PharmaMap · Atlas farmacológico. Logo de Enzo Brugueras, psicólogo clínico.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PharmaMap · Atlas farmacológico">
+<meta name="twitter:description" content="Atlas educativo para explorar medicamentos, familias e interacciones en salud mental.">
+<meta name="twitter:image" content="https://pharmamap.enzobrugueras.cl/assets/social/brand-atlas.png">
+<meta name="twitter:image:alt" content="PharmaMap · Atlas farmacológico. Logo de Enzo Brugueras.">
+<style id="brand-style">
+.brand .brand-icon { width:2.25rem; height:2.25rem; flex:none; border:1px solid var(--control-line); border-radius:.55rem; object-fit:cover; }
+.intro.brand-intro { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.25rem; }
+.brand-intro-copy { flex:1 1 240px; min-width:0; }
+.brand-intro .brand-logo { width:clamp(135px, 17vw, 210px); max-width:100%; height:auto; border-radius:.75rem; flex:none; }
+.brand-footer { display:flex; align-items:center; gap:.6rem; }
+.brand-footer .brand-logo { display:block; width:112px; max-width:100%; height:auto; border-radius:.45rem; }
+@media (max-width:650px) { .brand-intro .brand-logo { width:140px; } .brand-intro-copy { flex-basis:100%; } }
+</style>
 <script type="module" src="./src/app.mjs"></script>
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
-<header class="top"><a class="brand" href="#mapa"><span class="mark" aria-hidden="true">✣</span> PharmaMap</a>
+<header class="top"><a class="brand" href="#mapa"><img class="brand-icon" src="./assets/social/enzo-icon.png" width="128" height="128" alt=""> PharmaMap</a>
 <nav aria-label="Navegación principal"><a href="#mapa">Mapa</a><a href="#inventario">Inventario</a><a href="#interacciones">Interacciones</a><a href="#sintomas">Síntomas</a><a href="#sustancias">Sustancias</a><a href="#comparador">Comparador</a><a href="#expectativas">¿Qué puedo esperar del tratamiento?</a><a href="#pacientes">Pacientes</a></nav>
 <button id="theme" type="button">Tema claro</button></header>
 <main id="main" tabindex="-1">
-<div class="intro"><p class="eyebrow">Ps. Enzo Brugueras 2026</p><h1 id="title" tabindex="-1">Mapa farmacológico</h1>
-<p id="subtitle">Explora el inventario por familia y consulta la ficha de cada principio activo.</p></div>
+<div class="intro brand-intro"><div class="brand-intro-copy"><p class="eyebrow">Ps. Enzo Brugueras 2026</p><h1 id="title" tabindex="-1">Mapa farmacológico</h1>
+<p id="subtitle">Explora el inventario por familia y consulta la ficha de cada principio activo.</p></div><img class="brand-logo" src="./assets/social/enzo-logo.webp" width="2000" height="2000" alt="Logo de Enzo Brugueras, psicólogo clínico"></div>
 <div class="notice">Herramienta educativa. Las presentaciones corresponden al inventario de referencia de 2026. La disponibilidad actual requiere confirmación local. Validación clínica profesional pendiente.</div>
 <div class="workspace" id="catalog-workspace">
 <aside class="sidebar" aria-label="Exploración del inventario">
@@ -369,7 +396,7 @@
   </article>
 </section>
 
-<footer><span>PharmaMap · Atlas farmacológico educativo</span><span>Ps. Enzo Brugueras</span></footer>
+<footer><span>PharmaMap · Atlas farmacológico educativo</span><span class="brand-footer"><img class="brand-logo" src="./assets/social/enzo-logo.webp" width="2000" height="2000" alt=""><span>Ps. Enzo Brugueras</span></span></footer>
 <p class="sr-only" aria-live="polite" id="announcement"></p><p id="error" role="alert" hidden></p>
 </main></body></html>
 
