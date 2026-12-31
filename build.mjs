@@ -1,3 +1,4 @@
+import { articles, publicationDate } from './editorial.mjs';
 import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 const root = new URL('./', import.meta.url);
@@ -60,38 +61,58 @@ const editorialPages = [
     "body": "<p class=\"editorial-lead\">PharmaMap busca que la información sea comprensible, verificable y transparente respecto de sus límites. El proyecto diferencia la documentación bibliográfica de la revisión clínica profesional.</p><h2>Selección de fuentes</h2><p>Para autorizaciones chilenas se priorizan los registros y folletos del <a href=\"https://registrosanitario.ispch.gob.cl/\">Instituto de Salud Pública de Chile (ISP)</a>. La clasificación de principios activos se orienta mediante el <a href=\"https://atcddd.fhi.no/atc_ddd_index/\">índice ATC/DDD</a>. También se consultan documentos de organismos reguladores de otras jurisdicciones (como <a href=\"https://cima.aemps.es/cima/publico/home.html\">AEMPS</a> o <a href=\"https://dailymed.nlm.nih.gov/dailymed/\">DailyMed</a>) y estudios científicos específicos. Las referencias extranjeras no se presentan como autorizaciones chilenas.</p><h2>Proceso de documentación</h2><ol><li>Identificar el documento y conservar su referencia, jurisdicción y fecha de consulta.</li><li>Relacionar cada afirmación con la sección de la fuente que la respalda, indicando su alcance y límites.</li><li>Distinguir evidencia directa y extrapolaciones, advertencias de clase y clasificaciones editoriales.</li><li>Verificar la integridad de los datos y revisar la presentación en la interfaz.</li><li>Someter las afirmaciones a revisión profesional antes de etiquetarlas como validadas; registrar responsable y fecha de revisión.</li></ol><h2>Interpretación de los resultados</h2><p>No evaluado significa que falta un registro documentado; no equivale a ausencia de interacción. Las asociaciones de síntomas no demuestran causalidad ni permiten estimar riesgos individuales. La relevancia de una interacción se interpreta según la fuente y no como probabilidad de ocurrencia.</p><h2>Estado de revisión y correcciones</h2><p>Los contenidos actuales están documentados en distinto grado y la validación clínica profesional permanece pendiente. La revisión por profesionales competentes en farmacología clínica es una etapa necesaria antes de atribuirles ese estado. Las correcciones se registrarán y las fuentes podrán actualizarse cuando cambie la evidencia.</p><p>Consulta las fichas y sus referencias, o <a href=\"../contacto/\">notifica una corrección</a>. La documentación técnica del esquema de datos y protocolo está disponible en <a href=\"https://github.com/Maildeenzo/PharmaMap/blob/main/DATOS.md\">el repositorio del proyecto</a>.</p>"
   }
 ];
+const escapeHtml = text => String(text).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const library = {
+  slug: 'biblioteca', label: 'Biblioteca', title: 'Biblioteca PharmaMap',
+  description: 'Artículos educativos sobre psicofármacos, salud mental, evidencia científica y conversaciones con el equipo tratante.',
+  body: '<p class="library-intro">Explora artículos educativos para comprender tu tratamiento, leer la evidencia científica y conversar con tu equipo de salud. Contenido dirigido a personas adultas y cuidadores; revisión clínica especializada pendiente.</p><section class="library-grid" aria-label="Artículos de la biblioteca">' +
+    articles.map(a => '<article class="library-card"><span class="library-category">' + escapeHtml(a.category) + '</span><h2><a href="./' + a.slug + '/">' + escapeHtml(a.title) + '</a></h2><p>' + escapeHtml(a.description) + '</p><a class="library-read" href="./' + a.slug + '/" aria-label="Leer: ' + escapeHtml(a.title) + '">Leer artículo →</a></article>').join('') + '</section>'
+};
+const menuPages = [library, ...editorialPages];
 const editorialNav = (prefix, current = '') => '<nav class="editorial-nav" aria-label="Información del sitio">' +
-  editorialPages.map(({slug, label}) => '<a href="' + prefix + slug + '/"' + (slug === current ? ' aria-current="page"' : '') + '>' + label + '</a>').join('') + '</nav>';
-for (const {slug, title, description, body} of editorialPages) {
+  menuPages.map(({slug, label}) => '<a href="' + prefix + slug + '/"' + (slug === current ? ' aria-current="page"' : '') + '>' + label + '</a>').join('') + '</nav>';
+const leafPages = articles.map(a => ({ ...a, slug: 'biblioteca/' + a.slug, isArticle: true }));
+const allEditorialPages = [...menuPages, ...leafPages];
+for (const {slug, title, description, body, category, sources, isArticle} of allEditorialPages) {
   const folder = new URL('dist/' + slug + '/', root);
   await mkdir(folder, {recursive:true});
   const canonical = new URL(slug + '/', publicSite).href;
-  const pageTitle = title + ' · PharmaMap';
-  const logo = brandLogo.replace('../../assets/', '../assets/');
-  const icon = brandIcon.replace('../../assets/', '../assets/');
+  const pageTitle = escapeHtml(title + ' · PharmaMap');
+  const desc = escapeHtml(description);
+  const prefix = '../'.repeat(slug.split('/').length);
+  const logo = brandLogo.replace('../../assets/', prefix + 'assets/');
+  const icon = brandIcon.replace('../../assets/', prefix + 'assets/');
+  const meta = '<div class="article-meta"><span>Edición: PharmaMap · Enzo Brugueras, responsable del proyecto</span><time datetime="' + publicationDate + '">31 de diciembre de 2026</time></div><p class="notice">Redacción asistida por IA; revisión clínica especializada pendiente. Información educativa para adultos; no sustituye la atención profesional.</p>';
+  const references = isArticle ? '<section class="article-sources" aria-label="Fuentes bibliográficas"><h2>Fuentes consultadas</h2><ol>' + sources.map(([label, url]) => '<li><a href="' + escapeHtml(url) + '">' + escapeHtml(label) + '</a></li>').join('') + '</ol><p class="editorial-date">Consultadas el 31 de diciembre de 2026. Las referencias internacionales no se presentan como autorizaciones chilenas.</p><p><a href="../../metodologia/">Metodología editorial</a> · <a href="../../contacto/">Notificar una corrección</a></p></section>' : '';
+  const share = isArticle ? '<div class="patient-share"><button type="button" data-share-url="' + canonical + '">Compartir artículo</button><span class="patient-share-status" role="status" aria-live="polite"></span><div class="patient-share-fallback" hidden><label>Enlace para copiar<input type="url" readonly value="' + canonical + '"></label></div></div>' : '';
   await writeFile(new URL('index.html', folder), [
     '<!doctype html><html lang="es"><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
     '<meta name="color-scheme" content="dark light">',
     '<title>' + pageTitle + '</title>',
-    '<meta name="description" content="' + description + '">',
+    '<meta name="description" content="' + desc + '">',
     '<link rel="canonical" href="' + canonical + '">',
-    '<meta property="og:type" content="website">',
+    '<meta property="og:type" content="' + (isArticle ? 'article' : 'website') + '">',
     '<meta property="og:title" content="' + pageTitle + '">',
-    '<meta property="og:description" content="' + description + '">',
+    '<meta property="og:description" content="' + desc + '">',
     '<meta property="og:url" content="' + canonical + '">',
     '<meta property="og:site_name" content="PharmaMap">',
     '<meta property="og:locale" content="es_CL">',
     '<meta property="og:image" content="' + new URL('assets/social/brand-atlas.png', publicSite).href + '">',
     '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
     '<meta name="twitter:card" content="summary_large_image">',
-    '<link rel="icon" type="image/png" href="../assets/social/enzo-icon.png">',
-    '<link rel="stylesheet" href="../' + stylesheet + '">' + brandStyle + '</head><body>',
+    '<meta name="twitter:title" content="' + pageTitle + '"><meta name="twitter:description" content="' + desc + '">',
+    '<meta name="twitter:image" content="' + new URL('assets/social/brand-atlas.png', publicSite).href + '">',
+    isArticle ? '<meta property="article:published_time" content="' + publicationDate + '">' : '',
+    '<link rel="icon" type="image/png" href="' + prefix + 'assets/social/enzo-icon.png">',
+    '<link rel="stylesheet" href="' + prefix + stylesheet + '">' + brandStyle + '</head><body>',
     '<a class="skip" href="#main">Ir al contenido</a>',
-    '<header class="top"><a class="brand" href="../">' + icon + ' PharmaMap</a><nav aria-label="Navegación principal"><a href="../">Atlas</a><a href="../#pacientes">Pacientes</a></nav></header>',
-    '<main class="editorial-main" id="main" tabindex="-1"><div class="intro brand-intro"><div class="brand-intro-copy"><p class="eyebrow">PharmaMap</p><h1>' + title + '</h1></div>' + logo + '</div>',
-    '<article class="editorial-prose">' + body + '</article>',
-    '<footer><span>PharmaMap · Atlas farmacológico educativo</span><span>Ps. Enzo Brugueras</span>' + editorialNav('../', slug) + '</footer></main></body></html>'
+    '<header class="top"><a class="brand" href="' + prefix + '">' + icon + ' PharmaMap</a><nav aria-label="Navegación principal"><a href="' + prefix + '">Atlas</a><a href="' + prefix + '#pacientes">Pacientes</a><a href="' + prefix + 'biblioteca/"' + (slug.startsWith('biblioteca') ? ' aria-current="page"' : '') + '>Biblioteca</a></nav></header>',
+    '<main class="editorial-main" id="main" tabindex="-1">',
+    isArticle ? '<a class="article-breadcrumb" href="../">← Volver a la biblioteca</a>' : '',
+    '<div class="intro brand-intro"><div class="brand-intro-copy"><p class="eyebrow">' + (isArticle ? escapeHtml(category) : 'PharmaMap') + '</p><h1>' + escapeHtml(title) + '</h1>' + (isArticle ? meta : '') + '</div>' + logo + '</div>',
+    slug === 'biblioteca' ? body : '<article class="editorial-prose' + (isArticle ? ' article-prose' : '') + '">' + share + body + references + '</article>',
+    '<footer><span>PharmaMap · Atlas farmacológico educativo</span><span>Ps. Enzo Brugueras</span>' + editorialNav(prefix, isArticle ? 'biblioteca' : slug) + '</footer></main>' + (isArticle ? shareScript : '') + '</body></html>'
   ].join('\n'), 'utf8');
 }
 
@@ -144,9 +165,9 @@ for (const [, id, title, body] of patientCards) {
 const deployedIndex = html.replace(/(<article data-patient-drug="([a-z]+)" hidden>\s*<h2>[^<]+<\/h2>)/g,
   (heading, _, id) => heading + '<p><a href="./pacientes/' + id + '/">Abrir ficha individual</a></p>'
 );
-await writeFile(new URL('dist/index.html', root), editorialPages.reduce((page, {slug}) => page.replace('href="' + new URL(slug + '/', publicSite).href + '"', 'href="./' + slug + '/"'), deployedIndex).replace('href="./src/style.css"', 'href="./' + stylesheet + '"'), 'utf8');
+await writeFile(new URL('dist/index.html', root), menuPages.reduce((page, {slug}) => page.replaceAll('href="' + new URL(slug + '/', publicSite).href + '"', 'href="./' + slug + '/"'), deployedIndex).replace('href="./src/style.css"', 'href="./' + stylesheet + '"'), 'utf8');
 
-const sitemapUrls = [publicSite.href, ...patientCards.map(([, id]) => patientUrl(id)), ...editorialPages.map(({slug}) => new URL(slug + '/', publicSite).href)];
+const sitemapUrls = [publicSite.href, ...patientCards.map(([, id]) => patientUrl(id)), ...allEditorialPages.map(({slug}) => new URL(slug + '/', publicSite).href)];
 await writeFile(new URL('dist/sitemap.xml', root), [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
